@@ -1,0 +1,228 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>DiveSea — Create Your NFT (Active)</title>
+  <link rel="icon" href="assets/images/logo-dark.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+  <div class="page">
+    <!-- Шапка сайта: логотип, навигация, поиск, кнопка Connect Wallet и мобильный бургер -->
+    <header class="header">
+      <div class="container">
+        <div class="header-inner">
+          <a class="header-logo" href="index.html">
+            <img src="assets/images/logo-dark.svg" width="53" height="53" alt="DiveSea">
+            <span class="header-logo-text">DiveSea</span>
+          </a>
+
+          <!-- Чисто CSS-переключатель мобильного меню -->
+          <input class="menu-toggle" type="checkbox" id="menu-toggle">
+          <label class="burger-btn" for="menu-toggle" aria-label="Toggle navigation menu">
+            <img src="assets/images/icon-burger.svg" width="32" height="22" alt="">
+          </label>
+
+          <div class="header-menu">
+            <nav class="nav" aria-label="Main navigation">
+              <ul class="nav-list">
+                <li><a class="nav-link" href="discover.html">Discover</a></li>
+                <li><a class="nav-link" href="creators.html">Creators</a></li>
+                <li><a class="nav-link nav-link--active" href="sell.html">Sell</a></li>
+                <li><a class="nav-link" href="stats.html">Stats</a></li>
+              </ul>
+            </nav>
+
+            <form class="search-box" action="discover.html" method="get">
+              <img class="search-icon" src="assets/images/icon-search.svg" width="22" height="22" alt="">
+              <input class="search-input" type="search" name="q" placeholder="Search Art Work / Creator" aria-label="Search Art Work or Creator">
+            </form>
+
+            <a class="btn-wallet" href="choose-wallet.html">Connect Wallet</a>
+          </div>
+        </div>
+      </div>
+    </header>
+
+    <!-- Основной контент: заполненная форма создания NFT с загруженным превью -->
+    <main class="main sell-page">
+      <div class="container">
+        <h1 class="sell-title">Create Your NFT</h1>
+
+        <!-- Модификатор sell-form--active включает чёрные рамки и заполненный стиль полей -->
+        <form class="sell-form sell-form--active" action="profile-collection.html" method="get">
+          <div class="sell-fields-col">
+            <!-- Название работы -->
+            <div class="sell-field">
+              <label class="sell-label" for="nft-name">Name</label>
+              <div class="sell-input-wrap">
+                <input class="sell-input" type="text" id="nft-name" name="name" value="Sun-Glass" placeholder="ArtWork Name">
+                <img class="sell-edit-icon" src="assets/images/icon-edit-pencil.png" width="20" height="20" alt="">
+              </div>
+            </div>
+
+            <!-- Описание работы -->
+            <div class="sell-field">
+              <label class="sell-label" for="nft-description">Description</label>
+              <div class="sell-input-wrap sell-input-wrap--textarea">
+                <textarea class="sell-textarea" id="nft-description" name="description" placeholder="Enter Your Description">Introducing the latest addition to the NFT world, a stunning glass NFT that is truly one-of-a-kind. Every angle of this NFT offers a unique and captivating experience, as the light refracts and dances across.</textarea>
+                <img class="sell-edit-icon" src="assets/images/icon-edit-pencil.png" width="20" height="20" alt="">
+              </div>
+            </div>
+
+            <!-- Роялти и размер в одной строке -->
+            <div class="sell-row sell-row--compact">
+              <div class="sell-field sell-field--royalty">
+                <label class="sell-label" for="nft-royalty">Royalty</label>
+                <div class="sell-select-wrap">
+                  <select class="sell-select" id="nft-royalty" name="royalty">
+                    <option value="10" selected>10%</option>
+                    <option value="15">15%</option>
+                    <option value="20">20%</option>
+                  </select>
+                  <img class="sell-select-arrow" src="assets/images/icon-dropdown-arrow.svg" width="10" height="6" alt="">
+                </div>
+              </div>
+
+              <div class="sell-field sell-field--size">
+                <label class="sell-label" for="nft-size">Size</label>
+                <div class="sell-input-wrap sell-input-wrap--size">
+                  <input class="sell-input sell-input--center" type="text" id="nft-size" name="size" value="1000 x 1000" placeholder="Ex - 100 x 100">
+                </div>
+              </div>
+            </div>
+
+            <!-- Теги -->
+            <div class="sell-field">
+              <label class="sell-label" for="nft-tags">Tags</label>
+              <div class="sell-input-wrap">
+                <input class="sell-input" type="text" id="nft-tags" name="tags" value="Glass-Sun-Beautiful SunSet-NFT Sun Glass" placeholder="Beautiful Castle, Monkeys ETC">
+                <img class="sell-edit-icon" src="assets/images/icon-edit-pencil.png" width="20" height="20" alt="">
+              </div>
+            </div>
+
+            <!-- Цена с валютой и количество в наличии -->
+            <div class="sell-row sell-row--price">
+              <div class="sell-field">
+                <label class="sell-label" for="nft-price">Price</label>
+                <div class="sell-price-wrap">
+                  <div class="sell-currency-wrap">
+                    <select class="sell-currency-select" id="nft-currency" name="currency" aria-label="Currency">
+                      <option value="ETH" selected>ETH</option>
+                      <option value="ETC">ETC</option>
+                      <option value="MATIC">MATIC</option>
+                    </select>
+                    <img class="sell-select-arrow" src="assets/images/icon-dropdown-arrow.svg" width="10" height="6" alt="">
+                  </div>
+                  <input class="sell-price-input" type="text" id="nft-price" name="price" value="1.087 Price" placeholder="0.00007 ETC">
+                </div>
+              </div>
+
+              <div class="sell-field">
+                <label class="sell-label" for="nft-stock">In Stock</label>
+                <div class="sell-select-wrap">
+                  <select class="sell-select" id="nft-stock" name="stock">
+                    <option value="001">001</option>
+                    <option value="005">005</option>
+                    <option value="008" selected>008</option>
+                    <option value="010">010</option>
+                  </select>
+                  <img class="sell-select-arrow" src="assets/images/icon-dropdown-arrow.svg" width="10" height="6" alt="">
+                </div>
+              </div>
+            </div>
+
+            <!-- Чисто CSS-переключатели продажи (без JavaScript и без position) -->
+            <div class="sell-toggles">
+              <div class="sell-toggle-row">
+                <div class="sell-toggle-info">
+                  <span class="sell-toggle-title">Put On Sale</span>
+                  <span class="sell-toggle-desc">People Will Bids On Your NFT Project</span>
+                </div>
+                <label class="sell-switch" aria-label="Put On Sale">
+                  <input class="sell-switch-input" type="checkbox" name="put_on_sale" checked>
+                  <span class="sell-switch-track">
+                    <span class="sell-switch-thumb"></span>
+                  </span>
+                </label>
+              </div>
+
+              <div class="sell-toggle-row">
+                <div class="sell-toggle-info">
+                  <span class="sell-toggle-title">Direct Sale</span>
+                  <span class="sell-toggle-desc">No Bids - Only Direct Salling</span>
+                </div>
+                <label class="sell-switch" aria-label="Direct Sale">
+                  <input class="sell-switch-input" type="checkbox" name="direct_sale">
+                  <span class="sell-switch-track">
+                    <span class="sell-switch-thumb"></span>
+                  </span>
+                </label>
+              </div>
+            </div>
+
+            <!-- Кнопка создания NFT -->
+            <button class="sell-submit-btn" type="submit">Create</button>
+          </div>
+
+          <!-- Правая колонка: загруженное изображение NFT с мягким свечением (CSS Grid без position) -->
+          <div class="sell-upload-col">
+            <div class="sell-preview">
+              <img class="sell-preview-glow" src="assets/images/nft-hero-secondary.jpg" width="475" height="417" alt="" aria-hidden="true">
+              <img class="sell-preview-img" src="assets/images/nft-hero-secondary.jpg" width="475" height="417" alt="Uploaded Sun-Glass NFT preview">
+            </div>
+            <a class="sell-upload-btn" href="sell.html">Upload</a>
+          </div>
+        </form>
+      </div>
+    </main>
+
+    <!-- Подвал сайта: логотип, навигация, копирайт и соцсети -->
+    <footer class="footer">
+      <div class="container">
+        <div class="footer-grid">
+          <a class="footer-logo" href="index.html">
+            <img src="assets/images/logo-light.svg" width="65" height="65" alt="DiveSea">
+            <span class="footer-logo-text">DiveSea</span>
+          </a>
+
+          <ul class="footer-nav">
+            <li><a class="footer-link" href="discover.html">Privacy Policy</a></li>
+            <li><a class="footer-link" href="discover.html">Term &amp; Conditions</a></li>
+            <li><a class="footer-link" href="creators.html">About Us</a></li>
+            <li><a class="footer-link" href="choose-wallet.html">Contact</a></li>
+          </ul>
+
+          <hr class="footer-divider">
+
+          <p class="footer-copy">&copy; 2023 DiveSea All Rights Reserved.</p>
+
+          <ul class="footer-socials">
+            <li>
+              <a class="footer-social-link" href="#instagram" aria-label="Instagram">
+                <img src="assets/images/icon-instagram-muted.svg" width="21" height="21" alt="">
+              </a>
+            </li>
+            <li>
+              <a class="footer-social-link" href="#linkedin" aria-label="LinkedIn">
+                <img src="assets/images/icon-linkedin-muted.svg" width="21" height="20" alt="">
+              </a>
+            </li>
+            <li>
+              <a class="footer-social-link" href="#facebook" aria-label="Facebook">
+                <img src="assets/images/icon-facebook-muted.svg" width="10" height="21" alt="">
+              </a>
+            </li>
+            <li>
+              <a class="footer-social-link" href="#twitter" aria-label="Twitter">
+                <img src="assets/images/icon-twitter-light.svg" width="21" height="17" alt="">
+              </a>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </footer>
+  </div>
+</body>
+</html>

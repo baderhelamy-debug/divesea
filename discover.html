@@ -1,0 +1,382 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>DiveSea — Discover NFTs</title>
+  <link rel="icon" href="assets/images/logo-dark.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+  <div class="page">
+    <!-- Шапка сайта: логотип, навигация, поиск, кнопка Connect Wallet и мобильный бургер -->
+    <header class="header">
+      <div class="container">
+        <div class="header-inner">
+          <a class="header-logo" href="index.html">
+            <img src="assets/images/logo-dark.svg" width="53" height="53" alt="DiveSea">
+            <span class="header-logo-text">DiveSea</span>
+          </a>
+
+          <!-- Чисто CSS-переключатель мобильного меню -->
+          <input class="menu-toggle" type="checkbox" id="menu-toggle">
+          <label class="burger-btn" for="menu-toggle" aria-label="Toggle navigation menu">
+            <img src="assets/images/icon-burger.svg" width="32" height="22" alt="">
+          </label>
+
+          <div class="header-menu">
+            <nav class="nav" aria-label="Main navigation">
+              <ul class="nav-list">
+                <li><a class="nav-link nav-link--active" href="discover.html">Discover</a></li>
+                <li><a class="nav-link" href="creators.html">Creators</a></li>
+                <li><a class="nav-link" href="sell.html">Sell</a></li>
+                <li><a class="nav-link" href="stats.html">Stats</a></li>
+              </ul>
+            </nav>
+
+            <form class="search-box" action="discover.html" method="get">
+              <img class="search-icon" src="assets/images/icon-search.svg" width="22" height="22" alt="">
+              <input class="search-input" type="search" name="q" placeholder="Search Art Work / Creator" aria-label="Search Art Work or Creator">
+            </form>
+
+            <a class="btn-wallet" href="choose-wallet.html">Connect Wallet</a>
+          </div>
+        </div>
+      </div>
+    </header>
+
+    <!-- Основной контент страницы каталога Discover NFTs -->
+    <main class="main">
+      <section class="catalog-section" aria-labelledby="discover-title">
+        <div class="container">
+          <!-- Заголовок и панель фильтров каталога -->
+          <div class="catalog-head">
+            <h1 class="section-title catalog-title" id="discover-title">Discover NFTs</h1>
+
+            <div class="filter-bar catalog-filters">
+              <a class="filter-btn" href="discover.html">
+                <img src="assets/images/icon-filter-category.svg" width="27" height="27" alt="">
+                <span>Category</span>
+              </a>
+              <a class="filter-btn" href="discover.html">
+                <img src="assets/images/icon-filter-collection.svg" width="27" height="27" alt="">
+                <span>Collection</span>
+              </a>
+              <a class="filter-btn" href="discover.html">
+                <img src="assets/images/icon-filter-price.svg" width="27" height="27" alt="">
+                <span>Price</span>
+              </a>
+            </div>
+          </div>
+
+          <!-- Сетка из 12 карточек NFT (3 ряда по 4 на десктопе, 8 карточек в столбец на мобильном) -->
+          <div class="nft-grid discover-grid">
+            <!-- Ряд 1, карточка 1 -->
+            <article class="nft-card">
+              <a class="nft-card-media" href="product-detail.html">
+                <img class="nft-card-img" src="assets/images/nft-sun-glass-1.jpg" width="254" height="254" alt="Sun-Glass">
+                <span class="nft-card-timer">07h 09m 12s</span>
+              </a>
+              <div class="nft-card-body">
+                <h2 class="nft-card-title"><a href="product-detail.html">Sun-Glass</a></h2>
+                <div class="nft-card-footer">
+                  <div class="nft-card-bid">
+                    <span class="nft-card-bid-label">Current bid</span>
+                    <span class="nft-card-price">
+                      <img class="nft-card-eth" src="assets/images/icon-eth.svg" width="21" height="21" alt="ETH">
+                      1.75
+                    </span>
+                  </div>
+                  <a class="nft-card-btn" href="product-detail-bid.html">PLACE BID</a>
+                </div>
+              </div>
+            </article>
+
+            <!-- Ряд 1, карточка 2 -->
+            <article class="nft-card">
+              <a class="nft-card-media" href="product-detail.html">
+                <img class="nft-card-img" src="assets/images/nft-hero-main.jpg" width="254" height="254" alt="Sun-Glass">
+                <span class="nft-card-timer">07h 09m 12s</span>
+              </a>
+              <div class="nft-card-body">
+                <h2 class="nft-card-title"><a href="product-detail.html">Sun-Glass</a></h2>
+                <div class="nft-card-footer">
+                  <div class="nft-card-bid">
+                    <span class="nft-card-bid-label">Current bid</span>
+                    <span class="nft-card-price">
+                      <img class="nft-card-eth" src="assets/images/icon-eth.svg" width="21" height="21" alt="ETH">
+                      1.75
+                    </span>
+                  </div>
+                  <a class="nft-card-btn" href="product-detail-bid.html">PLACE BID</a>
+                </div>
+              </div>
+            </article>
+
+            <!-- Ряд 1, карточка 3 -->
+            <article class="nft-card">
+              <a class="nft-card-media" href="product-detail.html">
+                <img class="nft-card-img" src="assets/images/nft-card-abstract-1.jpg" width="254" height="254" alt="Sun-Glass">
+                <span class="nft-card-timer">07h 09m 12s</span>
+              </a>
+              <div class="nft-card-body">
+                <h2 class="nft-card-title"><a href="product-detail.html">Sun-Glass</a></h2>
+                <div class="nft-card-footer">
+                  <div class="nft-card-bid">
+                    <span class="nft-card-bid-label">Current bid</span>
+                    <span class="nft-card-price">
+                      <img class="nft-card-eth" src="assets/images/icon-eth.svg" width="21" height="21" alt="ETH">
+                      1.75
+                    </span>
+                  </div>
+                  <a class="nft-card-btn" href="product-detail-bid.html">PLACE BID</a>
+                </div>
+              </div>
+            </article>
+
+            <!-- Ряд 1, карточка 4 -->
+            <article class="nft-card">
+              <a class="nft-card-media" href="product-detail.html">
+                <img class="nft-card-img" src="assets/images/nft-sun-glass-2.jpg" width="254" height="254" alt="NuEvey">
+                <span class="nft-card-timer">19H 09m 12s</span>
+              </a>
+              <div class="nft-card-body">
+                <h2 class="nft-card-title"><a href="product-detail.html">NuEvey</a></h2>
+                <div class="nft-card-footer">
+                  <div class="nft-card-bid">
+                    <span class="nft-card-bid-label">Current bid</span>
+                    <span class="nft-card-price">
+                      <img class="nft-card-eth" src="assets/images/icon-eth.svg" width="21" height="21" alt="ETH">
+                      1.25
+                    </span>
+                  </div>
+                  <a class="nft-card-btn" href="product-detail-bid.html">PLACE BID</a>
+                </div>
+              </div>
+            </article>
+
+            <!-- Ряд 2, карточка 5 -->
+            <article class="nft-card">
+              <a class="nft-card-media" href="product-detail.html">
+                <img class="nft-card-img" src="assets/images/nft-hero-main.jpg" width="254" height="254" alt="Sun-Glass">
+                <span class="nft-card-timer">07h 09m 12s</span>
+              </a>
+              <div class="nft-card-body">
+                <h2 class="nft-card-title"><a href="product-detail.html">Sun-Glass</a></h2>
+                <div class="nft-card-footer">
+                  <div class="nft-card-bid">
+                    <span class="nft-card-bid-label">Current bid</span>
+                    <span class="nft-card-price">
+                      <img class="nft-card-eth" src="assets/images/icon-eth.svg" width="21" height="21" alt="ETH">
+                      1.75
+                    </span>
+                  </div>
+                  <a class="nft-card-btn" href="product-detail-bid.html">PLACE BID</a>
+                </div>
+              </div>
+            </article>
+
+            <!-- Ряд 2, карточка 6 -->
+            <article class="nft-card">
+              <a class="nft-card-media" href="product-detail.html">
+                <img class="nft-card-img" src="assets/images/nft-sun-glass-1.jpg" width="254" height="254" alt="Sun-Glass">
+                <span class="nft-card-timer">07h 09m 12s</span>
+              </a>
+              <div class="nft-card-body">
+                <h2 class="nft-card-title"><a href="product-detail.html">Sun-Glass</a></h2>
+                <div class="nft-card-footer">
+                  <div class="nft-card-bid">
+                    <span class="nft-card-bid-label">Current bid</span>
+                    <span class="nft-card-price">
+                      <img class="nft-card-eth" src="assets/images/icon-eth.svg" width="21" height="21" alt="ETH">
+                      1.75
+                    </span>
+                  </div>
+                  <a class="nft-card-btn" href="product-detail-bid.html">PLACE BID</a>
+                </div>
+              </div>
+            </article>
+
+            <!-- Ряд 2, карточка 7 -->
+            <article class="nft-card">
+              <a class="nft-card-media" href="product-detail.html">
+                <img class="nft-card-img" src="assets/images/nft-sun-glass-2.jpg" width="254" height="254" alt="NuEvey">
+                <span class="nft-card-timer">19H 09m 12s</span>
+              </a>
+              <div class="nft-card-body">
+                <h2 class="nft-card-title"><a href="product-detail.html">NuEvey</a></h2>
+                <div class="nft-card-footer">
+                  <div class="nft-card-bid">
+                    <span class="nft-card-bid-label">Current bid</span>
+                    <span class="nft-card-price">
+                      <img class="nft-card-eth" src="assets/images/icon-eth.svg" width="21" height="21" alt="ETH">
+                      1.25
+                    </span>
+                  </div>
+                  <a class="nft-card-btn" href="product-detail-bid.html">PLACE BID</a>
+                </div>
+              </div>
+            </article>
+
+            <!-- Ряд 2, карточка 8 -->
+            <article class="nft-card">
+              <a class="nft-card-media" href="product-detail.html">
+                <img class="nft-card-img" src="assets/images/nft-card-abstract-1.jpg" width="254" height="254" alt="Sun-Glass">
+                <span class="nft-card-timer">07h 09m 12s</span>
+              </a>
+              <div class="nft-card-body">
+                <h2 class="nft-card-title"><a href="product-detail.html">Sun-Glass</a></h2>
+                <div class="nft-card-footer">
+                  <div class="nft-card-bid">
+                    <span class="nft-card-bid-label">Current bid</span>
+                    <span class="nft-card-price">
+                      <img class="nft-card-eth" src="assets/images/icon-eth.svg" width="21" height="21" alt="ETH">
+                      1.75
+                    </span>
+                  </div>
+                  <a class="nft-card-btn" href="product-detail-bid.html">PLACE BID</a>
+                </div>
+              </div>
+            </article>
+
+            <!-- Ряд 3, карточка 9 -->
+            <article class="nft-card">
+              <a class="nft-card-media" href="product-detail.html">
+                <img class="nft-card-img" src="assets/images/nft-card-abstract-1.jpg" width="254" height="254" alt="Sun-Glass">
+                <span class="nft-card-timer">07h 09m 12s</span>
+              </a>
+              <div class="nft-card-body">
+                <h2 class="nft-card-title"><a href="product-detail.html">Sun-Glass</a></h2>
+                <div class="nft-card-footer">
+                  <div class="nft-card-bid">
+                    <span class="nft-card-bid-label">Current bid</span>
+                    <span class="nft-card-price">
+                      <img class="nft-card-eth" src="assets/images/icon-eth.svg" width="21" height="21" alt="ETH">
+                      1.75
+                    </span>
+                  </div>
+                  <a class="nft-card-btn" href="product-detail-bid.html">PLACE BID</a>
+                </div>
+              </div>
+            </article>
+
+            <!-- Ряд 3, карточка 10 -->
+            <article class="nft-card">
+              <a class="nft-card-media" href="product-detail.html">
+                <img class="nft-card-img" src="assets/images/nft-sun-glass-1.jpg" width="254" height="254" alt="Sun-Glass">
+                <span class="nft-card-timer">07h 09m 12s</span>
+              </a>
+              <div class="nft-card-body">
+                <h2 class="nft-card-title"><a href="product-detail.html">Sun-Glass</a></h2>
+                <div class="nft-card-footer">
+                  <div class="nft-card-bid">
+                    <span class="nft-card-bid-label">Current bid</span>
+                    <span class="nft-card-price">
+                      <img class="nft-card-eth" src="assets/images/icon-eth.svg" width="21" height="21" alt="ETH">
+                      1.75
+                    </span>
+                  </div>
+                  <a class="nft-card-btn" href="product-detail-bid.html">PLACE BID</a>
+                </div>
+              </div>
+            </article>
+
+            <!-- Ряд 3, карточка 11 -->
+            <article class="nft-card">
+              <a class="nft-card-media" href="product-detail.html">
+                <img class="nft-card-img" src="assets/images/nft-hero-main.jpg" width="254" height="254" alt="Sun-Glass">
+                <span class="nft-card-timer">07h 09m 12s</span>
+              </a>
+              <div class="nft-card-body">
+                <h2 class="nft-card-title"><a href="product-detail.html">Sun-Glass</a></h2>
+                <div class="nft-card-footer">
+                  <div class="nft-card-bid">
+                    <span class="nft-card-bid-label">Current bid</span>
+                    <span class="nft-card-price">
+                      <img class="nft-card-eth" src="assets/images/icon-eth.svg" width="21" height="21" alt="ETH">
+                      1.75
+                    </span>
+                  </div>
+                  <a class="nft-card-btn" href="product-detail-bid.html">PLACE BID</a>
+                </div>
+              </div>
+            </article>
+
+            <!-- Ряд 3, карточка 12 -->
+            <article class="nft-card">
+              <a class="nft-card-media" href="product-detail.html">
+                <img class="nft-card-img" src="assets/images/nft-sun-glass-2.jpg" width="254" height="254" alt="NuEvey">
+                <span class="nft-card-timer">19H 09m 12s</span>
+              </a>
+              <div class="nft-card-body">
+                <h2 class="nft-card-title"><a href="product-detail.html">NuEvey</a></h2>
+                <div class="nft-card-footer">
+                  <div class="nft-card-bid">
+                    <span class="nft-card-bid-label">Current bid</span>
+                    <span class="nft-card-price">
+                      <img class="nft-card-eth" src="assets/images/icon-eth.svg" width="21" height="21" alt="ETH">
+                      1.25
+                    </span>
+                  </div>
+                  <a class="nft-card-btn" href="product-detail-bid.html">PLACE BID</a>
+                </div>
+              </div>
+            </article>
+          </div>
+
+          <!-- Индикатор подгрузки следующих карточек -->
+          <div class="loader-wrap catalog-loader catalog-loader--discover">
+            <div class="loader" role="status" aria-label="Loading more items"></div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- Подвал сайта: логотип, навигация, копирайт и соцсети -->
+    <footer class="footer">
+      <div class="container">
+        <div class="footer-grid">
+          <a class="footer-logo" href="index.html">
+            <img src="assets/images/logo-light.svg" width="65" height="65" alt="DiveSea">
+            <span class="footer-logo-text">DiveSea</span>
+          </a>
+
+          <ul class="footer-nav">
+            <li><a class="footer-link" href="discover.html">Privacy Policy</a></li>
+            <li><a class="footer-link" href="discover.html">Term &amp; Conditions</a></li>
+            <li><a class="footer-link" href="creators.html">About Us</a></li>
+            <li><a class="footer-link" href="choose-wallet.html">Contact</a></li>
+          </ul>
+
+          <hr class="footer-divider">
+
+          <p class="footer-copy">&copy; 2023 DiveSea All Rights Reserved.</p>
+
+          <ul class="footer-socials">
+            <li>
+              <a class="footer-social-link" href="#instagram" aria-label="Instagram">
+                <img src="assets/images/icon-instagram-muted.svg" width="21" height="21" alt="">
+              </a>
+            </li>
+            <li>
+              <a class="footer-social-link" href="#linkedin" aria-label="LinkedIn">
+                <img src="assets/images/icon-linkedin-muted.svg" width="21" height="20" alt="">
+              </a>
+            </li>
+            <li>
+              <a class="footer-social-link" href="#facebook" aria-label="Facebook">
+                <img src="assets/images/icon-facebook-muted.svg" width="10" height="21" alt="">
+              </a>
+            </li>
+            <li>
+              <a class="footer-social-link" href="#twitter" aria-label="Twitter">
+                <img src="assets/images/icon-twitter-light.svg" width="21" height="17" alt="">
+              </a>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </footer>
+  </div>
+</body>
+</html>

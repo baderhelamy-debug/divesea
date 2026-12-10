@@ -1,0 +1,1003 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>DiveSea — Home Extended</title>
+  <link rel="icon" href="assets/images/logo-dark.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+  <div class="page">
+    <!-- Шапка сайта: логотип, навигация, поиск, кнопка Connect Wallet и мобильный бургер -->
+    <header class="header">
+      <div class="container">
+        <div class="header-inner">
+          <a class="header-logo" href="index.html">
+            <img src="assets/images/logo-dark.svg" width="53" height="53" alt="DiveSea">
+            <span class="header-logo-text">DiveSea</span>
+          </a>
+
+          <!-- Чисто CSS-переключатель мобильного меню -->
+          <input class="menu-toggle" type="checkbox" id="menu-toggle">
+          <label class="burger-btn" for="menu-toggle" aria-label="Toggle navigation menu">
+            <img src="assets/images/icon-burger.svg" width="32" height="22" alt="">
+          </label>
+
+          <div class="header-menu">
+            <nav class="nav" aria-label="Main navigation">
+              <ul class="nav-list">
+                <li><a class="nav-link" href="discover.html">Discover</a></li>
+                <li><a class="nav-link" href="creators.html">Creators</a></li>
+                <li><a class="nav-link" href="sell.html">Sell</a></li>
+                <li><a class="nav-link" href="stats.html">Stats</a></li>
+              </ul>
+            </nav>
+
+            <form class="search-box" action="discover.html" method="get">
+              <img class="search-icon" src="assets/images/icon-search.svg" width="22" height="22" alt="">
+              <input class="search-input" type="search" name="q" placeholder="Search Art Work / Creator" aria-label="Search Art Work or Creator">
+            </form>
+
+            <a class="btn-wallet" href="choose-wallet.html">Connect Wallet</a>
+          </div>
+        </div>
+      </div>
+    </header>
+
+    <main class="main">
+      <!-- Первый экран (Hero): заголовок, кнопки, статистика и композиция карточек NFT -->
+      <section class="hero">
+        <div class="container">
+          <div class="hero-grid">
+            <div class="hero-content">
+              <p class="hero-eyebrow">
+                <span class="hero-eyebrow-line" aria-hidden="true"></span>
+                <span class="hero-eyebrow-text">OVER 1M CREATORS</span>
+              </p>
+
+              <h1 class="hero-title">Discover And Create NFTs</h1>
+
+              <p class="hero-desc">
+                Discover, Create and Sell NFTs On Our NFT Marketplace With Over Thousands Of NFTs And Get a <strong>$20 bonus</strong>.
+              </p>
+
+              <div class="hero-actions">
+                <a class="btn btn-primary hero-btn-explore" href="discover.html">Explore More</a>
+                <a class="btn btn-outline hero-btn-create" href="sell.html">Create NFT</a>
+              </div>
+
+              <!-- Показатели платформы на десктопе и планшете -->
+              <ul class="hero-stats">
+                <li class="hero-stat">
+                  <span class="hero-stat-value">430K+</span>
+                  <span class="hero-stat-label">Art Works</span>
+                </li>
+                <li class="hero-stat">
+                  <span class="hero-stat-value">159K+</span>
+                  <span class="hero-stat-label">Creators</span>
+                </li>
+                <li class="hero-stat">
+                  <span class="hero-stat-value">87K+</span>
+                  <span class="hero-stat-label">Collections</span>
+                </li>
+              </ul>
+
+              <!-- Рейтинг Trustpilot для мобильной версии -->
+              <div class="hero-trust">
+                <img class="hero-trust-logo" src="assets/images/logo-trustpilot.svg" width="98" height="24" alt="Trustpilot">
+                <img class="hero-trust-stars" src="assets/images/icon-stars.svg" width="77" height="12" alt="5 stars">
+                <span class="hero-trust-count">4900+</span>
+              </div>
+            </div>
+
+            <!-- Правая визуальная композиция на CSS Grid без position -->
+            <div class="hero-visual">
+              <div class="hero-main-col">
+                <a class="glow-card hero-card-main" href="product-detail.html">
+                  <img class="glow-card-blur" src="assets/images/nft-hero-main.jpg" width="391" height="395" alt="" aria-hidden="true">
+                  <img class="glow-card-img" src="assets/images/nft-hero-main.jpg" width="391" height="395" alt="Featured 3D NFT artwork">
+                </a>
+
+                <div class="slider-nav hero-nav">
+                  <button class="slider-nav-btn" type="button" aria-label="Previous artwork">
+                    <img src="assets/images/icon-arrow-left.svg" width="24" height="24" alt="">
+                  </button>
+                  <span class="slider-nav-divider" aria-hidden="true"></span>
+                  <button class="slider-nav-btn" type="button" aria-label="Next artwork">
+                    <img src="assets/images/icon-arrow-right.svg" width="24" height="24" alt="">
+                  </button>
+                </div>
+              </div>
+
+              <div class="hero-side-col">
+                <div class="hero-dots" aria-hidden="true">
+                  <img src="assets/images/dot-ornament.svg" width="173" height="192" alt="">
+                  <img src="assets/images/dot-ornament.svg" width="173" height="192" alt="">
+                </div>
+
+                <img class="hero-arrow" src="assets/images/hero-arrow.svg" width="129" height="124" alt="" aria-hidden="true">
+
+                <a class="glow-card hero-card-secondary" href="product-detail-v2.html">
+                  <img class="glow-card-blur" src="assets/images/nft-hero-secondary.jpg" width="319" height="322" alt="" aria-hidden="true">
+                  <img class="glow-card-img" src="assets/images/nft-hero-secondary.jpg" width="319" height="322" alt="Secondary gradient NFT artwork">
+                </a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Секция Weekly - Top NFT: горизонтальная витрина, переключатель и виджет Recent Viewed -->
+      <section class="weekly">
+        <div class="container">
+          <h2 class="section-title section-title--muted weekly-title">Weekly - Top NFT</h2>
+        </div>
+
+        <div class="weekly-slider">
+          <div class="weekly-track">
+            <article class="nft-card nft-card--weekly">
+              <a class="nft-card-media" href="product-detail.html">
+                <img class="nft-card-img" src="assets/images/nft-sun-glass-1.jpg" width="254" height="254" alt="Sun-Glass">
+                <span class="nft-card-timer">07h 09m 12s</span>
+              </a>
+              <div class="nft-card-body">
+                <h3 class="nft-card-title"><a href="product-detail.html">Sun-Glass</a></h3>
+                <div class="nft-card-footer">
+                  <div class="nft-card-bid">
+                    <span class="nft-card-bid-label">Current bid</span>
+                    <span class="nft-card-price">
+                      <img class="nft-card-eth" src="assets/images/icon-eth.svg" width="21" height="21" alt="ETH">
+                      1.75
+                    </span>
+                  </div>
+                  <a class="nft-card-btn" href="product-detail-bid.html">PLACE BID</a>
+                </div>
+              </div>
+            </article>
+
+            <article class="nft-card nft-card--weekly">
+              <a class="nft-card-media" href="product-detail.html">
+                <img class="nft-card-img" src="assets/images/nft-hero-main.jpg" width="254" height="254" alt="Sun-Glass">
+                <span class="nft-card-timer">07h 09m 12s</span>
+              </a>
+              <div class="nft-card-body">
+                <h3 class="nft-card-title"><a href="product-detail.html">Sun-Glass</a></h3>
+                <div class="nft-card-footer">
+                  <div class="nft-card-bid">
+                    <span class="nft-card-bid-label">Current bid</span>
+                    <span class="nft-card-price">
+                      <img class="nft-card-eth" src="assets/images/icon-eth.svg" width="21" height="21" alt="ETH">
+                      1.75
+                    </span>
+                  </div>
+                  <a class="nft-card-btn" href="product-detail-bid.html">PLACE BID</a>
+                </div>
+              </div>
+            </article>
+
+            <article class="nft-card nft-card--weekly">
+              <a class="nft-card-media" href="product-detail.html">
+                <img class="nft-card-img" src="assets/images/nft-card-abstract-1.jpg" width="254" height="254" alt="Sun-Glass">
+                <span class="nft-card-timer">07h 09m 12s</span>
+              </a>
+              <div class="nft-card-body">
+                <h3 class="nft-card-title"><a href="product-detail.html">Sun-Glass</a></h3>
+                <div class="nft-card-footer">
+                  <div class="nft-card-bid">
+                    <span class="nft-card-bid-label">Current bid</span>
+                    <span class="nft-card-price">
+                      <img class="nft-card-eth" src="assets/images/icon-eth.svg" width="21" height="21" alt="ETH">
+                      1.75
+                    </span>
+                  </div>
+                  <a class="nft-card-btn" href="product-detail-bid.html">PLACE BID</a>
+                </div>
+              </div>
+            </article>
+
+            <article class="nft-card nft-card--weekly">
+              <a class="nft-card-media" href="product-detail.html">
+                <img class="nft-card-img" src="assets/images/nft-sun-glass-2.jpg" width="254" height="254" alt="NuEvey">
+                <span class="nft-card-timer">19H 09m 12s</span>
+              </a>
+              <div class="nft-card-body">
+                <h3 class="nft-card-title"><a href="product-detail.html">NuEvey</a></h3>
+                <div class="nft-card-footer">
+                  <div class="nft-card-bid">
+                    <span class="nft-card-bid-label">Current bid</span>
+                    <span class="nft-card-price">
+                      <img class="nft-card-eth" src="assets/images/icon-eth.svg" width="21" height="21" alt="ETH">
+                      1.25
+                    </span>
+                  </div>
+                  <a class="nft-card-btn" href="product-detail-bid.html">PLACE BID</a>
+                </div>
+              </div>
+            </article>
+
+            <article class="nft-card nft-card--weekly">
+              <a class="nft-card-media" href="product-detail.html">
+                <img class="nft-card-img" src="assets/images/nft-nuvaware.jpg" width="254" height="254" alt="NuEvey">
+                <span class="nft-card-timer">19H 09m 12s</span>
+              </a>
+              <div class="nft-card-body">
+                <h3 class="nft-card-title"><a href="product-detail.html">NuEvey</a></h3>
+                <div class="nft-card-footer">
+                  <div class="nft-card-bid">
+                    <span class="nft-card-bid-label">Current bid</span>
+                    <span class="nft-card-price">
+                      <img class="nft-card-eth" src="assets/images/icon-eth.svg" width="21" height="21" alt="ETH">
+                      1.25
+                    </span>
+                  </div>
+                  <a class="nft-card-btn" href="product-detail-bid.html">PLACE BID</a>
+                </div>
+              </div>
+            </article>
+          </div>
+        </div>
+
+        <div class="container">
+          <div class="weekly-bottom">
+            <div class="weekly-nav-wrap">
+              <div class="slider-nav">
+                <button class="slider-nav-btn" type="button" aria-label="Previous">
+                  <img src="assets/images/icon-arrow-left.svg" width="24" height="24" alt="">
+                </button>
+                <span class="slider-nav-divider" aria-hidden="true"></span>
+                <button class="slider-nav-btn" type="button" aria-label="Next">
+                  <img src="assets/images/icon-arrow-right.svg" width="24" height="24" alt="">
+                </button>
+              </div>
+            </div>
+
+            <!-- Карточка Recent Viewed, выступающая за нижнюю границу серой секции -->
+            <aside class="recent-card recent-card--weekly" aria-label="Recent Viewed">
+              <div class="recent-card-head">
+                <h3 class="recent-card-title">Recent Viewed</h3>
+                <img class="recent-card-dots" src="assets/images/icon-dots-vertical.svg" width="21" height="21" alt="">
+              </div>
+
+              <ul class="recent-list">
+                <li class="recent-item">
+                  <a class="recent-author" href="profile-collection.html">
+                    <span class="recent-avatar-wrap">
+                      <img class="recent-avatar" src="assets/images/avatar-alex-ca.jpg" width="46" height="46" alt="Alex Ca.">
+                      <span class="recent-rank">1</span>
+                    </span>
+                    <span class="recent-meta">
+                      <span class="recent-name">Alex Ca.</span>
+                      <span class="recent-handle">Alexy</span>
+                    </span>
+                  </a>
+                  <div class="recent-stats">
+                    <span class="recent-eth">
+                      <img src="assets/images/icon-eth.svg" width="17" height="17" alt="ETH">
+                      8,456
+                    </span>
+                    <span class="recent-change stat-positive">+23,00%</span>
+                  </div>
+                </li>
+
+                <li class="recent-item">
+                  <a class="recent-author" href="profile-collection.html">
+                    <span class="recent-avatar-wrap">
+                      <img class="recent-avatar" src="assets/images/avatar-julia-sa.jpg" width="46" height="46" alt="Juliya S.">
+                      <span class="recent-rank">2</span>
+                    </span>
+                    <span class="recent-meta">
+                      <span class="recent-name recent-name--bold">Juliya S.</span>
+                      <span class="recent-handle">JuliyaS</span>
+                    </span>
+                  </a>
+                  <div class="recent-stats">
+                    <span class="recent-eth">
+                      <img src="assets/images/icon-eth.svg" width="17" height="17" alt="ETH">
+                      5,327
+                    </span>
+                    <span class="recent-change stat-negative">-32,01%</span>
+                  </div>
+                </li>
+              </ul>
+            </aside>
+          </div>
+        </div>
+      </section>
+
+      <!-- Секция Top Collection: таблица ведущих коллекций -->
+      <section class="top-collection">
+        <div class="container">
+          <h2 class="section-title top-collection-title">Top Collection</h2>
+
+          <div class="collection-table" role="table" aria-label="Top NFT Collections">
+            <div class="collection-head" role="row">
+              <span class="collection-head-col" role="columnheader">Collection</span>
+              <span class="collection-head-col collection-head-volume" role="columnheader">Volume</span>
+              <span class="collection-head-col collection-head-hide-mobile" role="columnheader">24h %</span>
+              <span class="collection-head-col collection-head-hide-mobile" role="columnheader">Floor Price</span>
+              <span class="collection-head-col collection-head-hide-mobile" role="columnheader">Owners</span>
+              <span class="collection-head-col collection-head-hide-mobile collection-head-items" role="columnheader">Items</span>
+            </div>
+
+            <div class="collection-row" role="row">
+              <a class="collection-author" href="profile-collection.html" role="cell">
+                <span class="collection-avatar-wrap">
+                  <img class="collection-avatar" src="assets/images/avatar-alex-ca.jpg" width="84" height="84" alt="Alex Ca.">
+                  <span class="collection-rank">1</span>
+                </span>
+                <span class="collection-info">
+                  <span class="collection-name">Alex Ca.</span>
+                  <span class="collection-by">By Alex</span>
+                </span>
+              </a>
+              <span class="collection-eth collection-volume" role="cell">
+                <img src="assets/images/icon-eth.svg" width="32" height="32" alt="ETH">
+                8,456
+              </span>
+              <span class="collection-change stat-positive" role="cell">+ 27.78%</span>
+              <span class="collection-eth collection-floor" role="cell">
+                <img src="assets/images/icon-eth.svg" width="32" height="32" alt="ETH">
+                3,5
+              </span>
+              <span class="collection-stat collection-owners" role="cell">2.2K</span>
+              <span class="collection-stat collection-items" role="cell">500</span>
+            </div>
+
+            <div class="collection-row" role="row">
+              <a class="collection-author" href="profile-collection.html" role="cell">
+                <span class="collection-avatar-wrap">
+                  <img class="collection-avatar" src="assets/images/avatar-julia-sa.jpg" width="84" height="84" alt="Alex Ca.">
+                  <span class="collection-rank">2</span>
+                </span>
+                <span class="collection-info">
+                  <span class="collection-name">Alex Ca.</span>
+                  <span class="collection-by">By Alex</span>
+                </span>
+              </a>
+              <span class="collection-eth collection-volume" role="cell">
+                <img src="assets/images/icon-eth.svg" width="32" height="32" alt="ETH">
+                4,780
+              </span>
+              <span class="collection-change stat-positive" role="cell">+ 27.78%</span>
+              <span class="collection-eth collection-floor" role="cell">
+                <img src="assets/images/icon-eth.svg" width="32" height="32" alt="ETH">
+                7,9
+              </span>
+              <span class="collection-stat collection-owners" role="cell">3.4K</span>
+              <span class="collection-stat collection-items" role="cell">900</span>
+            </div>
+
+            <div class="collection-row" role="row">
+              <a class="collection-author" href="profile-collection.html" role="cell">
+                <span class="collection-avatar-wrap">
+                  <img class="collection-avatar" src="assets/images/avatar-alex-ca.jpg" width="84" height="84" alt="Alex Ca.">
+                  <span class="collection-rank">3</span>
+                </span>
+                <span class="collection-info">
+                  <span class="collection-name">Alex Ca.</span>
+                  <span class="collection-by">By Alex</span>
+                </span>
+              </a>
+              <span class="collection-eth collection-volume" role="cell">
+                <img src="assets/images/icon-eth.svg" width="32" height="32" alt="ETH">
+                8,456
+              </span>
+              <span class="collection-change stat-positive" role="cell">+ 27.78%</span>
+              <span class="collection-eth collection-floor" role="cell">
+                <img src="assets/images/icon-eth.svg" width="32" height="32" alt="ETH">
+                3,5
+              </span>
+              <span class="collection-stat collection-owners" role="cell">2.2K</span>
+              <span class="collection-stat collection-items" role="cell">500</span>
+            </div>
+
+            <div class="collection-row" role="row">
+              <a class="collection-author" href="profile-collection.html" role="cell">
+                <span class="collection-avatar-wrap">
+                  <img class="collection-avatar" src="assets/images/avatar-julia-sa.jpg" width="84" height="84" alt="Alex Ca.">
+                  <span class="collection-rank">4</span>
+                </span>
+                <span class="collection-info">
+                  <span class="collection-name">Alex Ca.</span>
+                  <span class="collection-by">By Alex</span>
+                </span>
+              </a>
+              <span class="collection-eth collection-volume" role="cell">
+                <img src="assets/images/icon-eth.svg" width="32" height="32" alt="ETH">
+                4,780
+              </span>
+              <span class="collection-change stat-positive" role="cell">+ 27.78%</span>
+              <span class="collection-eth collection-floor" role="cell">
+                <img src="assets/images/icon-eth.svg" width="32" height="32" alt="ETH">
+                7,9
+              </span>
+              <span class="collection-stat collection-owners" role="cell">3.4K</span>
+              <span class="collection-stat collection-items" role="cell">900</span>
+            </div>
+          </div>
+
+          <div class="explore-all-wrap">
+            <a class="explore-all-link" href="stats.html">
+              <span>Explore All</span>
+              <span class="explore-all-arrow" aria-hidden="true">
+                <img src="assets/images/icon-view-all-arrow.svg" width="7" height="14" alt="">
+              </span>
+            </a>
+          </div>
+        </div>
+      </section>
+
+      <!-- Секция Explore Marketplace: фильтры и сетка 2x4 карточек NFT -->
+      <section class="explore">
+        <div class="container">
+          <h2 class="section-title explore-title">Explore Marketplace</h2>
+
+          <div class="filter-bar explore-filters">
+            <a class="filter-btn filter-btn--hide-mobile" href="discover.html">All</a>
+            <a class="filter-btn" href="discover.html">
+              <img src="assets/images/icon-filter-category.svg" width="25" height="25" alt="">
+              <span>Category</span>
+            </a>
+            <a class="filter-btn" href="discover.html">
+              <img src="assets/images/icon-filter-collection.svg" width="25" height="25" alt="">
+              <span>Collection</span>
+            </a>
+            <a class="filter-btn" href="discover.html">
+              <img src="assets/images/icon-filter-price.svg" width="25" height="25" alt="">
+              <span>Price</span>
+            </a>
+          </div>
+
+          <div class="nft-grid">
+            <article class="nft-card">
+              <a class="nft-card-media" href="product-detail.html">
+                <img class="nft-card-img" src="assets/images/nft-sun-glass-1.jpg" width="254" height="254" alt="Sun-Glass">
+                <span class="nft-card-timer">07h 09m 12s</span>
+              </a>
+              <div class="nft-card-body">
+                <h3 class="nft-card-title"><a href="product-detail.html">Sun-Glass</a></h3>
+                <div class="nft-card-footer">
+                  <div class="nft-card-bid">
+                    <span class="nft-card-bid-label">Current bid</span>
+                    <span class="nft-card-price">
+                      <img class="nft-card-eth" src="assets/images/icon-eth.svg" width="21" height="21" alt="ETH">
+                      1.75
+                    </span>
+                  </div>
+                  <a class="nft-card-btn" href="product-detail-bid.html">PLACE BID</a>
+                </div>
+              </div>
+            </article>
+
+            <article class="nft-card">
+              <a class="nft-card-media" href="product-detail.html">
+                <img class="nft-card-img" src="assets/images/nft-hero-main.jpg" width="254" height="254" alt="Sun-Glass">
+                <span class="nft-card-timer">07h 09m 12s</span>
+              </a>
+              <div class="nft-card-body">
+                <h3 class="nft-card-title"><a href="product-detail.html">Sun-Glass</a></h3>
+                <div class="nft-card-footer">
+                  <div class="nft-card-bid">
+                    <span class="nft-card-bid-label">Current bid</span>
+                    <span class="nft-card-price">
+                      <img class="nft-card-eth" src="assets/images/icon-eth.svg" width="21" height="21" alt="ETH">
+                      1.75
+                    </span>
+                  </div>
+                  <a class="nft-card-btn" href="product-detail-bid.html">PLACE BID</a>
+                </div>
+              </div>
+            </article>
+
+            <article class="nft-card">
+              <a class="nft-card-media" href="product-detail.html">
+                <img class="nft-card-img" src="assets/images/nft-card-abstract-1.jpg" width="254" height="254" alt="Sun-Glass">
+                <span class="nft-card-timer">07h 09m 12s</span>
+              </a>
+              <div class="nft-card-body">
+                <h3 class="nft-card-title"><a href="product-detail.html">Sun-Glass</a></h3>
+                <div class="nft-card-footer">
+                  <div class="nft-card-bid">
+                    <span class="nft-card-bid-label">Current bid</span>
+                    <span class="nft-card-price">
+                      <img class="nft-card-eth" src="assets/images/icon-eth.svg" width="21" height="21" alt="ETH">
+                      1.75
+                    </span>
+                  </div>
+                  <a class="nft-card-btn" href="product-detail-bid.html">PLACE BID</a>
+                </div>
+              </div>
+            </article>
+
+            <article class="nft-card">
+              <a class="nft-card-media" href="product-detail.html">
+                <img class="nft-card-img" src="assets/images/nft-sun-glass-2.jpg" width="254" height="254" alt="NuEvey">
+                <span class="nft-card-timer">19H 09m 12s</span>
+              </a>
+              <div class="nft-card-body">
+                <h3 class="nft-card-title"><a href="product-detail.html">NuEvey</a></h3>
+                <div class="nft-card-footer">
+                  <div class="nft-card-bid">
+                    <span class="nft-card-bid-label">Current bid</span>
+                    <span class="nft-card-price">
+                      <img class="nft-card-eth" src="assets/images/icon-eth.svg" width="21" height="21" alt="ETH">
+                      1.25
+                    </span>
+                  </div>
+                  <a class="nft-card-btn" href="product-detail-bid.html">PLACE BID</a>
+                </div>
+              </div>
+            </article>
+
+            <article class="nft-card nft-card--hide-mobile">
+              <a class="nft-card-media" href="product-detail.html">
+                <img class="nft-card-img" src="assets/images/nft-card-abstract-1.jpg" width="254" height="254" alt="Sun-Glass">
+                <span class="nft-card-timer">07h 09m 12s</span>
+              </a>
+              <div class="nft-card-body">
+                <h3 class="nft-card-title"><a href="product-detail.html">Sun-Glass</a></h3>
+                <div class="nft-card-footer">
+                  <div class="nft-card-bid">
+                    <span class="nft-card-bid-label">Current bid</span>
+                    <span class="nft-card-price">
+                      <img class="nft-card-eth" src="assets/images/icon-eth.svg" width="21" height="21" alt="ETH">
+                      1.75
+                    </span>
+                  </div>
+                  <a class="nft-card-btn" href="product-detail-bid.html">PLACE BID</a>
+                </div>
+              </div>
+            </article>
+
+            <article class="nft-card nft-card--hide-mobile">
+              <a class="nft-card-media" href="product-detail.html">
+                <img class="nft-card-img" src="assets/images/nft-sun-glass-2.jpg" width="254" height="254" alt="NuEvey">
+                <span class="nft-card-timer">19H 09m 12s</span>
+              </a>
+              <div class="nft-card-body">
+                <h3 class="nft-card-title"><a href="product-detail.html">NuEvey</a></h3>
+                <div class="nft-card-footer">
+                  <div class="nft-card-bid">
+                    <span class="nft-card-bid-label">Current bid</span>
+                    <span class="nft-card-price">
+                      <img class="nft-card-eth" src="assets/images/icon-eth.svg" width="21" height="21" alt="ETH">
+                      1.25
+                    </span>
+                  </div>
+                  <a class="nft-card-btn" href="product-detail-bid.html">PLACE BID</a>
+                </div>
+              </div>
+            </article>
+
+            <article class="nft-card nft-card--hide-mobile">
+              <a class="nft-card-media" href="product-detail.html">
+                <img class="nft-card-img" src="assets/images/nft-hero-main.jpg" width="254" height="254" alt="Sun-Glass">
+                <span class="nft-card-timer">07h 09m 12s</span>
+              </a>
+              <div class="nft-card-body">
+                <h3 class="nft-card-title"><a href="product-detail.html">Sun-Glass</a></h3>
+                <div class="nft-card-footer">
+                  <div class="nft-card-bid">
+                    <span class="nft-card-bid-label">Current bid</span>
+                    <span class="nft-card-price">
+                      <img class="nft-card-eth" src="assets/images/icon-eth.svg" width="21" height="21" alt="ETH">
+                      1.75
+                    </span>
+                  </div>
+                  <a class="nft-card-btn" href="product-detail-bid.html">PLACE BID</a>
+                </div>
+              </div>
+            </article>
+
+            <article class="nft-card nft-card--hide-mobile">
+              <a class="nft-card-media" href="product-detail.html">
+                <img class="nft-card-img" src="assets/images/nft-sun-glass-1.jpg" width="254" height="254" alt="Sun-Glass">
+                <span class="nft-card-timer">07h 09m 12s</span>
+              </a>
+              <div class="nft-card-body">
+                <h3 class="nft-card-title"><a href="product-detail.html">Sun-Glass</a></h3>
+                <div class="nft-card-footer">
+                  <div class="nft-card-bid">
+                    <span class="nft-card-bid-label">Current bid</span>
+                    <span class="nft-card-price">
+                      <img class="nft-card-eth" src="assets/images/icon-eth.svg" width="21" height="21" alt="ETH">
+                      1.75
+                    </span>
+                  </div>
+                  <a class="nft-card-btn" href="product-detail-bid.html">PLACE BID</a>
+                </div>
+              </div>
+            </article>
+          </div>
+
+          <div class="explore-all-wrap">
+            <a class="explore-all-link" href="discover.html">
+              <span>Explore All</span>
+              <span class="explore-all-arrow" aria-hidden="true">
+                <img src="assets/images/icon-view-all-arrow.svg" width="7" height="14" alt="">
+              </span>
+            </a>
+          </div>
+        </div>
+      </section>
+
+      <!-- Секция Just Unleash - Your Inner Collector: преимущества и многослойный коллаж -->
+      <section class="unleash">
+        <div class="container">
+          <hr class="unleash-divider">
+
+          <div class="unleash-grid">
+            <h2 class="unleash-title">
+              <span class="unleash-title-muted">Just Unleash -</span><br>
+              Your Inner Collector
+            </h2>
+
+            <ul class="unleash-list">
+              <li class="unleash-list-item">
+                <img src="assets/images/icon-check-circle.svg" width="20" height="20" alt="">
+                <span>Best Seller All Around World</span>
+              </li>
+              <li class="unleash-list-item">
+                <img src="assets/images/icon-check-circle.svg" width="20" height="20" alt="">
+                <span>$2M+ Transections Every Day</span>
+              </li>
+              <li class="unleash-list-item">
+                <img src="assets/images/icon-check-circle.svg" width="20" height="20" alt="">
+                <span>Secure Transactions</span>
+              </li>
+              <li class="unleash-list-item">
+                <img src="assets/images/icon-check-circle.svg" width="20" height="20" alt="">
+                <span>Exclusive Collections From Sellers</span>
+              </li>
+              <li class="unleash-list-item">
+                <img src="assets/images/icon-check-circle.svg" width="20" height="20" alt="">
+                <span>Easy Buying and Selling</span>
+              </li>
+              <li class="unleash-list-item">
+                <img src="assets/images/icon-check-circle.svg" width="20" height="20" alt="">
+                <span>Join Our Community</span>
+              </li>
+            </ul>
+
+            <div class="unleash-action">
+              <a class="btn btn-primary unleash-btn" href="#community">
+                <span>Explore More</span>
+                <img src="assets/images/icon-arrow-right-btn.svg" width="22" height="22" alt="">
+              </a>
+            </div>
+
+            <!-- Коллаж из 4 слоёв на CSS Grid (grid-area: 1 / 1) без position -->
+            <div class="unleash-collage">
+              <div class="unleash-dots" aria-hidden="true">
+                <img src="assets/images/dot-ornament.svg" width="192" height="173" alt="">
+                <img src="assets/images/dot-ornament.svg" width="192" height="173" alt="">
+              </div>
+
+              <!-- Карточка Best Sellers -->
+              <div class="best-sellers-card">
+                <div class="best-sellers-head">
+                  <h3 class="best-sellers-title">Best Sellers</h3>
+                  <img class="best-sellers-dots" src="assets/images/icon-dots-vertical.svg" width="21" height="21" alt="">
+                </div>
+
+                <ul class="best-sellers-list">
+                  <li class="seller-row">
+                    <a class="seller-profile" href="profile-collection.html">
+                      <span class="seller-avatar-wrap">
+                        <img class="seller-avatar" src="assets/images/avatar-alex-ca.jpg" width="56" height="56" alt="Jailyn Crona">
+                        <span class="seller-rank">1</span>
+                      </span>
+                      <span class="seller-meta">
+                        <span class="seller-name">Jailyn Crona</span>
+                        <span class="seller-earning">$23,102.27</span>
+                      </span>
+                    </a>
+                    <a class="seller-btn" href="creators.html">Follow</a>
+                  </li>
+
+                  <li class="seller-row">
+                    <a class="seller-profile" href="profile-collection.html">
+                      <span class="seller-avatar-wrap">
+                        <img class="seller-avatar" src="assets/images/avatar-julia-sa.jpg" width="56" height="56" alt="Jailyn Crona">
+                        <span class="seller-rank">1</span>
+                      </span>
+                      <span class="seller-meta">
+                        <span class="seller-name">Jailyn Crona</span>
+                        <span class="seller-earning">$23,102.27</span>
+                      </span>
+                    </a>
+                    <a class="seller-btn" href="creators.html">Follow</a>
+                  </li>
+
+                  <li class="seller-row">
+                    <a class="seller-profile" href="profile-collection.html">
+                      <span class="seller-avatar-wrap">
+                        <img class="seller-avatar" src="assets/images/avatar-richard-co.jpg" width="56" height="56" alt="Jailyn Crona">
+                        <span class="seller-rank">1</span>
+                      </span>
+                      <span class="seller-meta">
+                        <span class="seller-name">Jailyn Crona</span>
+                        <span class="seller-earning">$23,102.27</span>
+                      </span>
+                    </a>
+                    <a class="seller-btn" href="creators.html">Follow</a>
+                  </li>
+
+                  <li class="seller-row">
+                    <a class="seller-profile" href="profile-collection.html">
+                      <span class="seller-avatar-wrap">
+                        <img class="seller-avatar" src="assets/images/nft-card-abstract-1.jpg" width="56" height="56" alt="Jailyn Crona">
+                        <span class="seller-rank">1</span>
+                      </span>
+                      <span class="seller-meta">
+                        <span class="seller-name">Jailyn Crona</span>
+                        <span class="seller-earning">$23,102.27</span>
+                      </span>
+                    </a>
+                    <a class="seller-btn seller-btn--active" href="creators.html">Unfollow</a>
+                  </li>
+
+                  <li class="seller-row">
+                    <a class="seller-profile" href="profile-collection.html">
+                      <span class="seller-avatar-wrap">
+                        <img class="seller-avatar" src="assets/images/avatar-edward-ma.jpg" width="56" height="56" alt="Jailyn Crona">
+                        <span class="seller-rank">1</span>
+                      </span>
+                      <span class="seller-meta">
+                        <span class="seller-name">Jailyn Crona</span>
+                        <span class="seller-earning">$23,102.27</span>
+                      </span>
+                    </a>
+                    <a class="seller-btn" href="creators.html">Follow</a>
+                  </li>
+
+                  <li class="seller-row">
+                    <a class="seller-profile" href="profile-collection.html">
+                      <span class="seller-avatar-wrap">
+                        <img class="seller-avatar" src="assets/images/avatar-trevor-pu.jpg" width="56" height="56" alt="Jailyn Crona">
+                        <span class="seller-rank">1</span>
+                      </span>
+                      <span class="seller-meta">
+                        <span class="seller-name">Jailyn Crona</span>
+                        <span class="seller-earning">$23,102.27</span>
+                      </span>
+                    </a>
+                    <a class="seller-btn seller-btn--active" href="creators.html">Unfollow</a>
+                  </li>
+                </ul>
+              </div>
+
+              <!-- Карточка Recent Viewed поверх нижней левой части Best Sellers -->
+              <div class="recent-card recent-card--unleash">
+                <div class="recent-card-head">
+                  <h3 class="recent-card-title">Recent Viewed</h3>
+                  <img class="recent-card-dots" src="assets/images/icon-dots-vertical.svg" width="21" height="21" alt="">
+                </div>
+
+                <ul class="recent-list">
+                  <li class="recent-item">
+                    <a class="recent-author" href="profile-collection.html">
+                      <span class="recent-avatar-wrap">
+                        <img class="recent-avatar" src="assets/images/avatar-alex-ca.jpg" width="41" height="41" alt="Alex Ca.">
+                        <span class="recent-rank">1</span>
+                      </span>
+                      <span class="recent-meta">
+                        <span class="recent-name">Alex Ca.</span>
+                        <span class="recent-handle">Alexy</span>
+                      </span>
+                    </a>
+                    <div class="recent-stats">
+                      <span class="recent-eth">
+                        <img src="assets/images/icon-eth.svg" width="15" height="15" alt="ETH">
+                        8,456
+                      </span>
+                      <span class="recent-change stat-positive">+23,00%</span>
+                    </div>
+                  </li>
+
+                  <li class="recent-item">
+                    <a class="recent-author" href="profile-collection.html">
+                      <span class="recent-avatar-wrap">
+                        <img class="recent-avatar" src="assets/images/avatar-julia-sa.jpg" width="41" height="41" alt="Juliya S.">
+                        <span class="recent-rank">2</span>
+                      </span>
+                      <span class="recent-meta">
+                        <span class="recent-name recent-name--bold">Juliya S.</span>
+                        <span class="recent-handle">JuliyaS</span>
+                      </span>
+                    </a>
+                    <div class="recent-stats">
+                      <span class="recent-eth">
+                        <img src="assets/images/icon-eth.svg" width="15" height="15" alt="ETH">
+                        5,327
+                      </span>
+                      <span class="recent-change stat-negative">-32,01%</span>
+                    </div>
+                  </li>
+                </ul>
+              </div>
+
+              <!-- Полупрозрачная плашка уведомления о новой ставке -->
+              <div class="notif-card">
+                <span class="notif-dot" aria-hidden="true"></span>
+                <span class="notif-avatar-wrap">
+                  <img class="notif-avatar" src="assets/images/avatar-notif-cube.jpg" width="42" height="42" alt="Rotation">
+                  <img class="notif-verified" src="assets/images/icon-verified.svg" width="18" height="18" alt="Verified">
+                </span>
+                <div class="notif-body">
+                  <p class="notif-line">
+                    <span class="notif-muted">New bid</span>
+                    <strong class="notif-strong">Rotation</strong>
+                  </p>
+                  <p class="notif-price">0.002 ETH</p>
+                  <p class="notif-time">6 Oct 2022, 11:44 PM</p>
+                </div>
+                <img class="notif-thumb" src="assets/images/avatar-notif-cube.jpg" width="61" height="61" alt="Rotation NFT preview">
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Расширенная секция Join The Community: орбитальные кольца и 9 аватаров на CSS Grid -->
+      <section class="community" id="community">
+        <div class="community-orbit">
+          <img class="community-rings" src="assets/images/community-rings.svg" width="1061" height="1061" alt="" aria-hidden="true">
+
+          <!-- 9 аватаров участников на орбитах через grid-area: 1 / 1 и процентные отступы -->
+          <img class="community-avatar community-avatar--sm community-avatar--1" src="assets/images/avatar-julia-sa.jpg" width="52" height="52" alt="Community creator">
+          <img class="community-avatar community-avatar--lg community-avatar--2" src="assets/images/avatar-alex-ca.jpg" width="65" height="65" alt="Community creator">
+          <img class="community-avatar community-avatar--sm community-avatar--3" src="assets/images/nft-community-1.jpg" width="52" height="52" alt="Community artwork">
+          <img class="community-avatar community-avatar--lg community-avatar--4" src="assets/images/nft-community-2.jpg" width="65" height="65" alt="Community artwork">
+          <img class="community-avatar community-avatar--sm community-avatar--5" src="assets/images/nft-card-abstract-2.jpg" width="52" height="52" alt="Community artwork">
+          <img class="community-avatar community-avatar--lg community-avatar--6" src="assets/images/nft-card-abstract-1.jpg" width="65" height="65" alt="Community artwork">
+          <img class="community-avatar community-avatar--sm community-avatar--7" src="assets/images/nft-community-3.jpg" width="52" height="52" alt="Community artwork">
+          <img class="community-avatar community-avatar--sm community-avatar--8" src="assets/images/nft-card-abstract-1.jpg" width="52" height="52" alt="Community artwork">
+          <img class="community-avatar community-avatar--sm community-avatar--9" src="assets/images/avatar-edward-ma.jpg" width="52" height="52" alt="Community creator">
+
+          <div class="community-center">
+            <h2 class="community-title">
+              Join The<br>
+              <span class="community-title-muted">Community</span>
+            </h2>
+            <p class="community-desc">
+              Our vibrant community is full of collectors, artists, and enthusiasts who share a passion for one-of-a-kind digital.
+            </p>
+            <a class="btn btn-primary community-btn" href="creators.html">Join Our Community</a>
+          </div>
+        </div>
+      </section>
+
+      <!-- Расширенная секция FAQs: чисто-CSS аккордеон на <details>/<summary> -->
+      <section class="faq">
+        <div class="container">
+          <h2 class="faq-title">
+            Frequently Asked<br>
+            <span class="faq-title-muted">Questions</span>
+          </h2>
+
+          <div class="faq-list">
+            <details class="faq-item">
+              <summary class="faq-question">
+                <span>What is an NFT?</span>
+                <img class="faq-icon" src="assets/images/icon-faq-plus.svg" width="33" height="33" alt="">
+              </summary>
+              <div class="faq-answer">
+                An NFT (non-fungible token) is a unique digital asset verified on a blockchain that proves authenticity and ownership of digital artwork, collectibles, or media.
+              </div>
+            </details>
+
+            <details class="faq-item">
+              <summary class="faq-question">
+                <span>What can I use NFTs for?</span>
+                <img class="faq-icon" src="assets/images/icon-faq-plus.svg" width="33" height="33" alt="">
+              </summary>
+              <div class="faq-answer">
+                You can collect digital art, support independent creators, trade verified items on the marketplace, and unlock exclusive community memberships or perks.
+              </div>
+            </details>
+
+            <details class="faq-item">
+              <summary class="faq-question">
+                <span>What is the difference between an NFT and cryptocurrency?</span>
+                <img class="faq-icon" src="assets/images/icon-faq-plus.svg" width="33" height="33" alt="">
+              </summary>
+              <div class="faq-answer">
+                Cryptocurrencies like Ethereum are fungible and interchangeable one-for-one, while every NFT has a distinct token ID and unique value that cannot be swapped equally.
+              </div>
+            </details>
+
+            <details class="faq-item">
+              <summary class="faq-question">
+                <span>How much is an NFT worth?</span>
+                <img class="faq-icon" src="assets/images/icon-faq-plus.svg" width="33" height="33" alt="">
+              </summary>
+              <div class="faq-answer">
+                An NFT’s value is determined by rarity, creator reputation, collection demand, and live marketplace bids placed by collectors.
+              </div>
+            </details>
+
+            <details class="faq-item">
+              <summary class="faq-question">
+                <span>How do I purchase an NFT on your platform ?</span>
+                <img class="faq-icon" src="assets/images/icon-faq-plus.svg" width="33" height="33" alt="">
+              </summary>
+              <div class="faq-answer">
+                Connect your Ethereum wallet via Connect Wallet, browse the Discover catalog, and click Place Bid or Buy Now on any artwork you want to own.
+              </div>
+            </details>
+          </div>
+        </div>
+      </section>
+
+      <!-- Тёмный промо-баннер Create and Sell NFTs -->
+      <section class="cta-banner">
+        <div class="container">
+          <div class="cta-banner-box">
+            <div class="cta-banner-content">
+              <h2 class="cta-banner-title">Create and Sell NFTs</h2>
+              <p class="cta-banner-subtitle">World’s Largest NFT Place</p>
+              <div class="cta-banner-actions">
+                <a class="btn btn-white cta-banner-btn" href="discover.html">Explore More</a>
+                <a class="btn btn-outline-white cta-banner-btn" href="sell.html">Sell Artwork</a>
+              </div>
+            </div>
+
+            <div class="glow-card cta-banner-media">
+              <img class="glow-card-blur" src="assets/images/nft-hero-main.jpg" width="369" height="249" alt="" aria-hidden="true">
+              <img class="glow-card-img" src="assets/images/nft-hero-main.jpg" width="369" height="249" alt="Featured NFT artwork">
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- Подвал сайта: логотип, навигация, копирайт и соцсети -->
+    <footer class="footer">
+      <div class="container">
+        <div class="footer-grid">
+          <a class="footer-logo" href="index.html">
+            <img src="assets/images/logo-light.svg" width="65" height="65" alt="DiveSea">
+            <span class="footer-logo-text">DiveSea</span>
+          </a>
+
+          <ul class="footer-nav">
+            <li><a class="footer-link" href="discover.html">Privacy Policy</a></li>
+            <li><a class="footer-link" href="discover.html">Term &amp; Conditions</a></li>
+            <li><a class="footer-link" href="creators.html">About Us</a></li>
+            <li><a class="footer-link" href="choose-wallet.html">Contact</a></li>
+          </ul>
+
+          <hr class="footer-divider">
+
+          <p class="footer-copy">&copy; 2023 DiveSea All Rights Reserved.</p>
+
+          <ul class="footer-socials">
+            <li>
+              <a class="footer-social-link" href="#instagram" aria-label="Instagram">
+                <img src="assets/images/icon-instagram-muted.svg" width="21" height="21" alt="">
+              </a>
+            </li>
+            <li>
+              <a class="footer-social-link" href="#linkedin" aria-label="LinkedIn">
+                <img src="assets/images/icon-linkedin-muted.svg" width="21" height="20" alt="">
+              </a>
+            </li>
+            <li>
+              <a class="footer-social-link" href="#facebook" aria-label="Facebook">
+                <img src="assets/images/icon-facebook-muted.svg" width="10" height="21" alt="">
+              </a>
+            </li>
+            <li>
+              <a class="footer-social-link" href="#twitter" aria-label="Twitter">
+                <img src="assets/images/icon-twitter-light.svg" width="21" height="17" alt="">
+              </a>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </footer>
+  </div>
+</body>
+</html>

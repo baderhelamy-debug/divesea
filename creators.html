@@ -1,0 +1,450 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>DiveSea — Meet Our Great Creators</title>
+  <link rel="icon" href="assets/images/logo-dark.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+  <div class="page">
+    <!-- Шапка сайта: логотип, навигация, поиск, кнопка Connect Wallet и мобильный бургер -->
+    <header class="header">
+      <div class="container">
+        <div class="header-inner">
+          <a class="header-logo" href="index.html">
+            <img src="assets/images/logo-dark.svg" width="53" height="53" alt="DiveSea">
+            <span class="header-logo-text">DiveSea</span>
+          </a>
+
+          <!-- Чисто CSS-переключатель мобильного меню -->
+          <input class="menu-toggle" type="checkbox" id="menu-toggle">
+          <label class="burger-btn" for="menu-toggle" aria-label="Toggle navigation menu">
+            <img src="assets/images/icon-burger.svg" width="32" height="22" alt="">
+          </label>
+
+          <div class="header-menu">
+            <nav class="nav" aria-label="Main navigation">
+              <ul class="nav-list">
+                <li><a class="nav-link" href="discover.html">Discover</a></li>
+                <li><a class="nav-link nav-link--active" href="creators.html">Creators</a></li>
+                <li><a class="nav-link" href="sell.html">Sell</a></li>
+                <li><a class="nav-link" href="stats.html">Stats</a></li>
+              </ul>
+            </nav>
+
+            <form class="search-box" action="discover.html" method="get">
+              <img class="search-icon" src="assets/images/icon-search.svg" width="22" height="22" alt="">
+              <input class="search-input" type="search" name="q" placeholder="Search Art Work / Creator" aria-label="Search Art Work or Creator">
+            </form>
+
+            <a class="btn-wallet" href="choose-wallet.html">Connect Wallet</a>
+          </div>
+        </div>
+      </div>
+    </header>
+
+    <!-- Основной контент страницы авторов Meet Our Great Creators -->
+    <main class="main">
+      <section class="catalog-section creators-section" aria-labelledby="creators-title">
+        <div class="container">
+          <div class="catalog-head creators-head">
+            <h1 class="section-title catalog-title creators-title" id="creators-title">Meet Our Great Creators</h1>
+          </div>
+
+          <!-- Сетка карточек авторов: 2 ряда по 3 на десктопе и планшете, 3 карточки на мобильном -->
+          <div class="creators-grid">
+            <!-- Карточка 1: Alex Ca. -->
+            <article class="creator-card">
+              <a class="creator-card-banner" href="profile-collection.html" aria-label="Alex Ca. profile banner">
+                <img class="creator-card-banner-img" src="assets/images/creator-banner-3.jpg" width="371" height="205" alt="">
+              </a>
+
+              <a class="creator-card-avatar" href="profile-collection.html">
+                <img class="creator-card-avatar-img" src="assets/images/avatar-alex-ca.jpg" width="111" height="111" alt="Alex Ca.">
+              </a>
+
+              <div class="creator-card-body">
+                <div class="creator-card-name-row">
+                  <h2 class="creator-card-name"><a href="profile-collection.html">Alex Ca.</a></h2>
+                  <img class="verified-badge creator-verified" src="assets/images/icon-verified-blue.svg" width="24" height="24" alt="Verified">
+                </div>
+
+                <dl class="creator-card-stats">
+                  <div class="creator-stat">
+                    <dd class="creator-stat-value">5.8K</dd>
+                    <dt class="creator-stat-label">Items</dt>
+                  </div>
+                  <div class="creator-stat">
+                    <dd class="creator-stat-value">17.9K</dd>
+                    <dt class="creator-stat-label">Items</dt>
+                  </div>
+                  <div class="creator-stat">
+                    <dd class="creator-stat-value">
+                      <img class="creator-stat-eth" src="assets/images/icon-eth.svg" width="13" height="18" alt="ETH">
+                      <span>17.5</span>
+                    </dd>
+                    <dt class="creator-stat-label">Floor Price</dt>
+                  </div>
+                  <div class="creator-stat">
+                    <dd class="creator-stat-value">
+                      <img class="creator-stat-eth" src="assets/images/icon-eth.svg" width="13" height="18" alt="ETH">
+                      <span>22.4</span>
+                    </dd>
+                    <dt class="creator-stat-label">Traded</dt>
+                  </div>
+                </dl>
+
+                <div class="creator-thumbs">
+                  <a class="creator-thumb" href="product-detail.html">
+                    <img class="creator-thumb-img" src="assets/images/avatar-edward-ma.jpg" width="99" height="99" alt="Alex Ca. artwork 1">
+                  </a>
+                  <a class="creator-thumb" href="product-detail.html">
+                    <img class="creator-thumb-img" src="assets/images/nft-card-abstract-1.jpg" width="99" height="99" alt="Alex Ca. artwork 2">
+                  </a>
+                  <a class="creator-thumb" href="profile-collection.html">
+                    <img class="creator-thumb-img" src="assets/images/nft-card-abstract-4.jpg" width="99" height="99" alt="More artworks by Alex Ca.">
+                    <span class="creator-thumb-more">+55</span>
+                  </a>
+                </div>
+              </div>
+            </article>
+
+            <!-- Карточка 2: Zeno Ka. -->
+            <article class="creator-card">
+              <a class="creator-card-banner" href="profile-collection.html" aria-label="Zeno Ka. profile banner">
+                <img class="creator-card-banner-img" src="assets/images/creator-banner-2.jpg" width="371" height="205" alt="">
+              </a>
+
+              <a class="creator-card-avatar" href="profile-collection.html">
+                <img class="creator-card-avatar-img" src="assets/images/nft-card-abstract-1.jpg" width="111" height="111" alt="Zeno Ka.">
+              </a>
+
+              <div class="creator-card-body">
+                <div class="creator-card-name-row">
+                  <h2 class="creator-card-name"><a href="profile-collection.html">Zeno Ka.</a></h2>
+                  <img class="verified-badge creator-verified" src="assets/images/icon-verified-blue.svg" width="24" height="24" alt="Verified">
+                </div>
+
+                <dl class="creator-card-stats">
+                  <div class="creator-stat">
+                    <dd class="creator-stat-value">9.9K</dd>
+                    <dt class="creator-stat-label">Items</dt>
+                  </div>
+                  <div class="creator-stat">
+                    <dd class="creator-stat-value">14.9K</dd>
+                    <dt class="creator-stat-label">Items</dt>
+                  </div>
+                  <div class="creator-stat">
+                    <dd class="creator-stat-value">
+                      <img class="creator-stat-eth" src="assets/images/icon-eth.svg" width="13" height="18" alt="ETH">
+                      <span>16.4</span>
+                    </dd>
+                    <dt class="creator-stat-label">Floor Price</dt>
+                  </div>
+                  <div class="creator-stat">
+                    <dd class="creator-stat-value">
+                      <img class="creator-stat-eth" src="assets/images/icon-eth.svg" width="13" height="18" alt="ETH">
+                      <span>26.4</span>
+                    </dd>
+                    <dt class="creator-stat-label">Traded</dt>
+                  </div>
+                </dl>
+
+                <div class="creator-thumbs">
+                  <a class="creator-thumb" href="product-detail.html">
+                    <img class="creator-thumb-img" src="assets/images/avatar-richard-co.jpg" width="99" height="99" alt="Zeno Ka. artwork 1">
+                  </a>
+                  <a class="creator-thumb" href="product-detail.html">
+                    <img class="creator-thumb-img" src="assets/images/nft-card-abstract-3.jpg" width="99" height="99" alt="Zeno Ka. artwork 2">
+                  </a>
+                  <a class="creator-thumb" href="profile-collection.html">
+                    <img class="creator-thumb-img" src="assets/images/nft-card-abstract-2.jpg" width="99" height="99" alt="More artworks by Zeno Ka.">
+                    <span class="creator-thumb-more">+55</span>
+                  </a>
+                </div>
+              </div>
+            </article>
+
+            <!-- Карточка 3: Leon Zn. -->
+            <article class="creator-card">
+              <a class="creator-card-banner" href="profile-collection.html" aria-label="Leon Zn. profile banner">
+                <img class="creator-card-banner-img" src="assets/images/creator-banner-1.jpg" width="371" height="205" alt="">
+              </a>
+
+              <a class="creator-card-avatar" href="profile-collection.html">
+                <img class="creator-card-avatar-img" src="assets/images/avatar-richard-co.jpg" width="111" height="111" alt="Leon Zn.">
+              </a>
+
+              <div class="creator-card-body">
+                <div class="creator-card-name-row">
+                  <h2 class="creator-card-name"><a href="profile-collection.html">Leon Zn.</a></h2>
+                  <img class="verified-badge creator-verified" src="assets/images/icon-verified-blue.svg" width="24" height="24" alt="Verified">
+                </div>
+
+                <dl class="creator-card-stats">
+                  <div class="creator-stat">
+                    <dd class="creator-stat-value">7.8K</dd>
+                    <dt class="creator-stat-label">Items</dt>
+                  </div>
+                  <div class="creator-stat">
+                    <dd class="creator-stat-value">19.5K</dd>
+                    <dt class="creator-stat-label">Items</dt>
+                  </div>
+                  <div class="creator-stat">
+                    <dd class="creator-stat-value">
+                      <img class="creator-stat-eth" src="assets/images/icon-eth.svg" width="13" height="18" alt="ETH">
+                      <span>19.7</span>
+                    </dd>
+                    <dt class="creator-stat-label">Floor Price</dt>
+                  </div>
+                  <div class="creator-stat">
+                    <dd class="creator-stat-value">
+                      <img class="creator-stat-eth" src="assets/images/icon-eth.svg" width="13" height="18" alt="ETH">
+                      <span>54.5</span>
+                    </dd>
+                    <dt class="creator-stat-label">Traded</dt>
+                  </div>
+                </dl>
+
+                <div class="creator-thumbs">
+                  <a class="creator-thumb" href="product-detail.html">
+                    <img class="creator-thumb-img" src="assets/images/nft-card-abstract-3.jpg" width="99" height="99" alt="Leon Zn. artwork 1">
+                  </a>
+                  <a class="creator-thumb" href="product-detail.html">
+                    <img class="creator-thumb-img" src="assets/images/nft-card-abstract-2.jpg" width="99" height="99" alt="Leon Zn. artwork 2">
+                  </a>
+                  <a class="creator-thumb" href="profile-collection.html">
+                    <img class="creator-thumb-img" src="assets/images/nft-card-abstract-1.jpg" width="99" height="99" alt="More artworks by Leon Zn.">
+                    <span class="creator-thumb-more">+55</span>
+                  </a>
+                </div>
+              </div>
+            </article>
+
+            <!-- Карточка 4: Zeno Ka. -->
+            <article class="creator-card">
+              <a class="creator-card-banner" href="profile-collection.html" aria-label="Zeno Ka. profile banner">
+                <img class="creator-card-banner-img" src="assets/images/creator-banner-2.jpg" width="371" height="205" alt="">
+              </a>
+
+              <a class="creator-card-avatar" href="profile-collection.html">
+                <img class="creator-card-avatar-img" src="assets/images/nft-card-abstract-1.jpg" width="111" height="111" alt="Zeno Ka.">
+              </a>
+
+              <div class="creator-card-body">
+                <div class="creator-card-name-row">
+                  <h2 class="creator-card-name"><a href="profile-collection.html">Zeno Ka.</a></h2>
+                  <img class="verified-badge creator-verified" src="assets/images/icon-verified-blue.svg" width="24" height="24" alt="Verified">
+                </div>
+
+                <dl class="creator-card-stats">
+                  <div class="creator-stat">
+                    <dd class="creator-stat-value">9.9K</dd>
+                    <dt class="creator-stat-label">Items</dt>
+                  </div>
+                  <div class="creator-stat">
+                    <dd class="creator-stat-value">14.9K</dd>
+                    <dt class="creator-stat-label">Items</dt>
+                  </div>
+                  <div class="creator-stat">
+                    <dd class="creator-stat-value">
+                      <img class="creator-stat-eth" src="assets/images/icon-eth.svg" width="13" height="18" alt="ETH">
+                      <span>16.4</span>
+                    </dd>
+                    <dt class="creator-stat-label">Floor Price</dt>
+                  </div>
+                  <div class="creator-stat">
+                    <dd class="creator-stat-value">
+                      <img class="creator-stat-eth" src="assets/images/icon-eth.svg" width="13" height="18" alt="ETH">
+                      <span>26.4</span>
+                    </dd>
+                    <dt class="creator-stat-label">Traded</dt>
+                  </div>
+                </dl>
+
+                <div class="creator-thumbs">
+                  <a class="creator-thumb" href="product-detail.html">
+                    <img class="creator-thumb-img" src="assets/images/avatar-richard-co.jpg" width="99" height="99" alt="Zeno Ka. artwork 1">
+                  </a>
+                  <a class="creator-thumb" href="product-detail.html">
+                    <img class="creator-thumb-img" src="assets/images/nft-card-abstract-3.jpg" width="99" height="99" alt="Zeno Ka. artwork 2">
+                  </a>
+                  <a class="creator-thumb" href="profile-collection.html">
+                    <img class="creator-thumb-img" src="assets/images/nft-card-abstract-2.jpg" width="99" height="99" alt="More artworks by Zeno Ka.">
+                    <span class="creator-thumb-more">+55</span>
+                  </a>
+                </div>
+              </div>
+            </article>
+
+            <!-- Карточка 5: Leon Zn. -->
+            <article class="creator-card">
+              <a class="creator-card-banner" href="profile-collection.html" aria-label="Leon Zn. profile banner">
+                <img class="creator-card-banner-img" src="assets/images/creator-banner-1.jpg" width="371" height="205" alt="">
+              </a>
+
+              <a class="creator-card-avatar" href="profile-collection.html">
+                <img class="creator-card-avatar-img" src="assets/images/avatar-richard-co.jpg" width="111" height="111" alt="Leon Zn.">
+              </a>
+
+              <div class="creator-card-body">
+                <div class="creator-card-name-row">
+                  <h2 class="creator-card-name"><a href="profile-collection.html">Leon Zn.</a></h2>
+                  <img class="verified-badge creator-verified" src="assets/images/icon-verified-blue.svg" width="24" height="24" alt="Verified">
+                </div>
+
+                <dl class="creator-card-stats">
+                  <div class="creator-stat">
+                    <dd class="creator-stat-value">7.8K</dd>
+                    <dt class="creator-stat-label">Items</dt>
+                  </div>
+                  <div class="creator-stat">
+                    <dd class="creator-stat-value">19.5K</dd>
+                    <dt class="creator-stat-label">Items</dt>
+                  </div>
+                  <div class="creator-stat">
+                    <dd class="creator-stat-value">
+                      <img class="creator-stat-eth" src="assets/images/icon-eth.svg" width="13" height="18" alt="ETH">
+                      <span>19.7</span>
+                    </dd>
+                    <dt class="creator-stat-label">Floor Price</dt>
+                  </div>
+                  <div class="creator-stat">
+                    <dd class="creator-stat-value">
+                      <img class="creator-stat-eth" src="assets/images/icon-eth.svg" width="13" height="18" alt="ETH">
+                      <span>54.5</span>
+                    </dd>
+                    <dt class="creator-stat-label">Traded</dt>
+                  </div>
+                </dl>
+
+                <div class="creator-thumbs">
+                  <a class="creator-thumb" href="product-detail.html">
+                    <img class="creator-thumb-img" src="assets/images/nft-card-abstract-3.jpg" width="99" height="99" alt="Leon Zn. artwork 1">
+                  </a>
+                  <a class="creator-thumb" href="product-detail.html">
+                    <img class="creator-thumb-img" src="assets/images/nft-card-abstract-2.jpg" width="99" height="99" alt="Leon Zn. artwork 2">
+                  </a>
+                  <a class="creator-thumb" href="profile-collection.html">
+                    <img class="creator-thumb-img" src="assets/images/nft-card-abstract-1.jpg" width="99" height="99" alt="More artworks by Leon Zn.">
+                    <span class="creator-thumb-more">+55</span>
+                  </a>
+                </div>
+              </div>
+            </article>
+
+            <!-- Карточка 6: Alex Ca. -->
+            <article class="creator-card">
+              <a class="creator-card-banner" href="profile-collection.html" aria-label="Alex Ca. profile banner">
+                <img class="creator-card-banner-img" src="assets/images/creator-banner-3.jpg" width="371" height="205" alt="">
+              </a>
+
+              <a class="creator-card-avatar" href="profile-collection.html">
+                <img class="creator-card-avatar-img" src="assets/images/avatar-alex-ca.jpg" width="111" height="111" alt="Alex Ca.">
+              </a>
+
+              <div class="creator-card-body">
+                <div class="creator-card-name-row">
+                  <h2 class="creator-card-name"><a href="profile-collection.html">Alex Ca.</a></h2>
+                  <img class="verified-badge creator-verified" src="assets/images/icon-verified-blue.svg" width="24" height="24" alt="Verified">
+                </div>
+
+                <dl class="creator-card-stats">
+                  <div class="creator-stat">
+                    <dd class="creator-stat-value">5.8K</dd>
+                    <dt class="creator-stat-label">Items</dt>
+                  </div>
+                  <div class="creator-stat">
+                    <dd class="creator-stat-value">17.9K</dd>
+                    <dt class="creator-stat-label">Items</dt>
+                  </div>
+                  <div class="creator-stat">
+                    <dd class="creator-stat-value">
+                      <img class="creator-stat-eth" src="assets/images/icon-eth.svg" width="13" height="18" alt="ETH">
+                      <span>17.5</span>
+                    </dd>
+                    <dt class="creator-stat-label">Floor Price</dt>
+                  </div>
+                  <div class="creator-stat">
+                    <dd class="creator-stat-value">
+                      <img class="creator-stat-eth" src="assets/images/icon-eth.svg" width="13" height="18" alt="ETH">
+                      <span>22.4</span>
+                    </dd>
+                    <dt class="creator-stat-label">Traded</dt>
+                  </div>
+                </dl>
+
+                <div class="creator-thumbs">
+                  <a class="creator-thumb" href="product-detail.html">
+                    <img class="creator-thumb-img" src="assets/images/avatar-edward-ma.jpg" width="99" height="99" alt="Alex Ca. artwork 1">
+                  </a>
+                  <a class="creator-thumb" href="product-detail.html">
+                    <img class="creator-thumb-img" src="assets/images/nft-card-abstract-1.jpg" width="99" height="99" alt="Alex Ca. artwork 2">
+                  </a>
+                  <a class="creator-thumb" href="profile-collection.html">
+                    <img class="creator-thumb-img" src="assets/images/nft-card-abstract-4.jpg" width="99" height="99" alt="More artworks by Alex Ca.">
+                    <span class="creator-thumb-more">+55</span>
+                  </a>
+                </div>
+              </div>
+            </article>
+          </div>
+
+          <!-- Индикатор подгрузки следующих авторов -->
+          <div class="loader-wrap catalog-loader catalog-loader--creators">
+            <div class="loader" role="status" aria-label="Loading more items"></div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- Подвал сайта: логотип, навигация, копирайт и соцсети -->
+    <footer class="footer">
+      <div class="container">
+        <div class="footer-grid">
+          <a class="footer-logo" href="index.html">
+            <img src="assets/images/logo-light.svg" width="65" height="65" alt="DiveSea">
+            <span class="footer-logo-text">DiveSea</span>
+          </a>
+
+          <ul class="footer-nav">
+            <li><a class="footer-link" href="discover.html">Privacy Policy</a></li>
+            <li><a class="footer-link" href="discover.html">Term &amp; Conditions</a></li>
+            <li><a class="footer-link" href="creators.html">About Us</a></li>
+            <li><a class="footer-link" href="choose-wallet.html">Contact</a></li>
+          </ul>
+
+          <hr class="footer-divider">
+
+          <p class="footer-copy">&copy; 2023 DiveSea All Rights Reserved.</p>
+
+          <ul class="footer-socials">
+            <li>
+              <a class="footer-social-link" href="#instagram" aria-label="Instagram">
+                <img src="assets/images/icon-instagram-muted.svg" width="21" height="21" alt="">
+              </a>
+            </li>
+            <li>
+              <a class="footer-social-link" href="#linkedin" aria-label="LinkedIn">
+                <img src="assets/images/icon-linkedin-muted.svg" width="21" height="20" alt="">
+              </a>
+            </li>
+            <li>
+              <a class="footer-social-link" href="#facebook" aria-label="Facebook">
+                <img src="assets/images/icon-facebook-muted.svg" width="10" height="21" alt="">
+              </a>
+            </li>
+            <li>
+              <a class="footer-social-link" href="#twitter" aria-label="Twitter">
+                <img src="assets/images/icon-twitter-light.svg" width="21" height="17" alt="">
+              </a>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </footer>
+  </div>
+</body>
+</html>

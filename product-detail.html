@@ -1,0 +1,348 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>DiveSea — Product Detail</title>
+  <link rel="icon" href="assets/images/logo-dark.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+  <div class="page">
+    <!-- Шапка сайта: логотип, навигация, поиск, кнопка Connect Wallet и мобильный бургер -->
+    <header class="header">
+      <div class="container">
+        <div class="header-inner">
+          <a class="header-logo" href="index.html">
+            <img src="assets/images/logo-dark.svg" width="53" height="53" alt="DiveSea">
+            <span class="header-logo-text">DiveSea</span>
+          </a>
+
+          <!-- Чисто CSS-переключатель мобильного меню -->
+          <input class="menu-toggle" type="checkbox" id="menu-toggle">
+          <label class="burger-btn" for="menu-toggle" aria-label="Toggle navigation menu">
+            <img src="assets/images/icon-burger.svg" width="32" height="22" alt="">
+          </label>
+
+          <div class="header-menu">
+            <nav class="nav" aria-label="Main navigation">
+              <ul class="nav-list">
+                <li><a class="nav-link nav-link--active" href="discover.html">Discover</a></li>
+                <li><a class="nav-link" href="creators.html">Creators</a></li>
+                <li><a class="nav-link" href="sell.html">Sell</a></li>
+                <li><a class="nav-link" href="stats.html">Stats</a></li>
+              </ul>
+            </nav>
+
+            <form class="search-box" action="discover.html" method="get">
+              <img class="search-icon" src="assets/images/icon-search.svg" width="22" height="22" alt="">
+              <input class="search-input" type="search" name="q" placeholder="Search Art Work / Creator" aria-label="Search Art Work or Creator">
+            </form>
+
+            <a class="btn-wallet" href="choose-wallet.html">Connect Wallet</a>
+          </div>
+        </div>
+      </div>
+    </header>
+
+    <!-- Основное содержимое детальной страницы NFT -->
+    <main class="main">
+      <!-- Секция карточки выбранного NFT -->
+      <section class="product-detail-section">
+        <div class="container">
+          <!-- Кнопка возврата и заголовок страницы (на мобильном скрыты по макету) -->
+          <div class="product-detail-head">
+            <a class="product-back-btn" href="discover.html" aria-label="Back to Discover">
+              <img src="assets/images/icon-back-circle.svg" width="32" height="32" alt="">
+            </a>
+            <h1 class="product-detail-heading">Product Detail</h1>
+          </div>
+
+          <!-- Карточка NFT: изображение слева и информация о ставке справа -->
+          <article class="product-card">
+            <div class="product-card-media">
+              <img class="product-card-img" src="assets/images/nft-detail-project-sun.jpg" width="564" height="561" alt="Project Sun-Glass">
+            </div>
+
+            <div class="product-card-info">
+              <!-- Имя автора с галочкой отображается в мобильной версии макета -->
+              <a class="product-mobile-author" href="profile-collection.html">
+                <span>AlexCa.</span>
+                <img class="product-verified-icon" src="assets/images/icon-vector-2.svg" width="15" height="15" alt="Verified">
+              </a>
+
+              <h2 class="product-card-title">Project Sun-Glass</h2>
+              <p class="product-card-desc">A collection of 10,000 utility-enabled PFPs that feature a richly diverse and unique pool of rarity-powered traits.</p>
+
+              <!-- Создатель и владелец работы -->
+              <div class="product-people">
+                <a class="product-person" href="profile-collection.html">
+                  <img class="product-person-avatar" src="assets/images/avatar-creator-perperzon.png" width="66" height="66" alt="Perperzon">
+                  <div class="product-person-text">
+                    <span class="product-person-role">Created by</span>
+                    <span class="product-person-name">Perperzon</span>
+                  </div>
+                </a>
+
+                <a class="product-person" href="profile-collection.html">
+                  <img class="product-person-avatar" src="assets/images/avatar-owner-videz.png" width="66" height="66" alt="Videz">
+                  <div class="product-person-text">
+                    <span class="product-person-role">Owned by</span>
+                    <span class="product-person-name product-person-name--owner">Videz</span>
+                  </div>
+                </a>
+              </div>
+
+              <!-- Текущая ставка и дата окончания аукциона -->
+              <div class="product-meta">
+                <div class="product-bid-box">
+                  <span class="product-meta-label">Current Bid</span>
+                  <div class="product-bid-value">
+                    <img class="product-bid-eth" src="assets/images/icon-eth.svg" width="22" height="36" alt="ETH">
+                    <span>1.75</span>
+                  </div>
+                </div>
+
+                <div class="product-end-box">
+                  <span class="product-meta-label">End in</span>
+                  <p class="product-end-date">Jun 17, 2023 at 05:08</p>
+                </div>
+              </div>
+
+              <!-- Кнопка перехода к окну размещения ставки -->
+              <a class="product-bid-btn" href="product-detail-bid.html">
+                <img class="product-bid-btn-icon" src="assets/images/icon-wallet-btn.svg" width="22" height="22" alt="">
+                <span>Place Bid</span>
+              </a>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <!-- Секция других работ автора: 5 компактных карточек на десктопе/планшете и 3 карточки на мобильном -->
+      <section class="from-creator">
+        <div class="container">
+          <h2 class="from-creator-title">From Creator</h2>
+
+          <!-- Ряд из 5 компактных карточек для десктопа и планшета -->
+          <div class="creator-works-grid">
+            <article class="creator-work-card">
+              <a class="creator-work-media" href="product-detail-v2.html">
+                <img class="creator-work-img" src="assets/images/avatar-julia-sa.jpg" width="188" height="164" alt="Sun-Glass">
+              </a>
+              <div class="creator-work-author">
+                <a class="creator-work-author-name" href="profile-collection.html">Perperzon</a>
+                <img class="creator-work-verified" src="assets/images/icon-vector-2.svg" width="16" height="16" alt="Verified">
+              </div>
+              <h3 class="creator-work-title"><a href="product-detail-v2.html">Sun-Glass</a></h3>
+              <div class="creator-work-footer">
+                <span class="creator-work-price">
+                  <img class="creator-work-eth" src="assets/images/icon-eth.svg" width="13" height="18" alt="ETH">
+                  <span>16,4</span>
+                </span>
+                <span class="creator-work-likes">
+                  <img class="creator-work-heart" src="assets/images/icon-heart.svg" width="13" height="12" alt="Likes">
+                  <span>200</span>
+                </span>
+              </div>
+            </article>
+
+            <article class="creator-work-card">
+              <a class="creator-work-media" href="product-detail-v2.html">
+                <img class="creator-work-img" src="assets/images/avatar-richard-co.jpg" width="188" height="164" alt="Sun-Glass">
+              </a>
+              <div class="creator-work-author">
+                <a class="creator-work-author-name" href="profile-collection.html">Perperzon</a>
+                <img class="creator-work-verified" src="assets/images/icon-vector-2.svg" width="16" height="16" alt="Verified">
+              </div>
+              <h3 class="creator-work-title"><a href="product-detail-v2.html">Sun-Glass</a></h3>
+              <div class="creator-work-footer">
+                <span class="creator-work-price">
+                  <img class="creator-work-eth" src="assets/images/icon-eth.svg" width="13" height="18" alt="ETH">
+                  <span>16,4</span>
+                </span>
+                <span class="creator-work-likes">
+                  <img class="creator-work-heart" src="assets/images/icon-heart.svg" width="13" height="12" alt="Likes">
+                  <span>200</span>
+                </span>
+              </div>
+            </article>
+
+            <article class="creator-work-card">
+              <a class="creator-work-media" href="product-detail-v2.html">
+                <img class="creator-work-img" src="assets/images/nft-card-abstract-1.jpg" width="188" height="164" alt="Sun-Glass">
+              </a>
+              <div class="creator-work-author">
+                <a class="creator-work-author-name" href="profile-collection.html">Perperzon</a>
+                <img class="creator-work-verified" src="assets/images/icon-vector-2.svg" width="16" height="16" alt="Verified">
+              </div>
+              <h3 class="creator-work-title"><a href="product-detail-v2.html">Sun-Glass</a></h3>
+              <div class="creator-work-footer">
+                <span class="creator-work-price">
+                  <img class="creator-work-eth" src="assets/images/icon-eth.svg" width="13" height="18" alt="ETH">
+                  <span>16,4</span>
+                </span>
+                <span class="creator-work-likes">
+                  <img class="creator-work-heart" src="assets/images/icon-heart.svg" width="13" height="12" alt="Likes">
+                  <span>200</span>
+                </span>
+              </div>
+            </article>
+
+            <article class="creator-work-card">
+              <a class="creator-work-media" href="product-detail-v2.html">
+                <img class="creator-work-img" src="assets/images/nft-card-abstract-2.jpg" width="188" height="164" alt="Sun-Glass">
+              </a>
+              <div class="creator-work-author">
+                <a class="creator-work-author-name" href="profile-collection.html">Perperzon</a>
+                <img class="creator-work-verified" src="assets/images/icon-vector-2.svg" width="16" height="16" alt="Verified">
+              </div>
+              <h3 class="creator-work-title"><a href="product-detail-v2.html">Sun-Glass</a></h3>
+              <div class="creator-work-footer">
+                <span class="creator-work-price">
+                  <img class="creator-work-eth" src="assets/images/icon-eth.svg" width="13" height="18" alt="ETH">
+                  <span>16,4</span>
+                </span>
+                <span class="creator-work-likes">
+                  <img class="creator-work-heart" src="assets/images/icon-heart.svg" width="13" height="12" alt="Likes">
+                  <span>200</span>
+                </span>
+              </div>
+            </article>
+
+            <article class="creator-work-card">
+              <a class="creator-work-media" href="product-detail-v2.html">
+                <img class="creator-work-img" src="assets/images/avatar-alex-ca.jpg" width="188" height="164" alt="Sun-Glass">
+              </a>
+              <div class="creator-work-author">
+                <a class="creator-work-author-name" href="profile-collection.html">Perperzon</a>
+                <img class="creator-work-verified" src="assets/images/icon-vector-2.svg" width="16" height="16" alt="Verified">
+              </div>
+              <h3 class="creator-work-title"><a href="product-detail-v2.html">Sun-Glass</a></h3>
+              <div class="creator-work-footer">
+                <span class="creator-work-price">
+                  <img class="creator-work-eth" src="assets/images/icon-eth.svg" width="13" height="18" alt="ETH">
+                  <span>16,4</span>
+                </span>
+                <span class="creator-work-likes">
+                  <img class="creator-work-heart" src="assets/images/icon-heart.svg" width="13" height="12" alt="Likes">
+                  <span>200</span>
+                </span>
+              </div>
+            </article>
+          </div>
+
+          <!-- Вертикальный список из 3 стандартных карточек NFT для мобильного макета -->
+          <div class="creator-mobile-grid">
+            <article class="nft-card">
+              <a class="nft-card-media" href="product-detail-v2.html">
+                <img class="nft-card-img" src="assets/images/nft-hero-main.jpg" width="255" height="255" alt="Sun-Glass">
+                <span class="nft-card-timer">07h 09m 12s</span>
+              </a>
+              <div class="nft-card-body">
+                <h3 class="nft-card-title"><a href="product-detail-v2.html">Sun-Glass</a></h3>
+                <div class="nft-card-footer">
+                  <div class="nft-card-bid">
+                    <span class="nft-card-bid-label">Current bid</span>
+                    <span class="nft-card-price">
+                      <img class="nft-card-eth" src="assets/images/icon-eth.svg" width="21" height="21" alt="ETH">
+                      1.75
+                    </span>
+                  </div>
+                  <a class="nft-card-btn" href="product-detail-bid.html">PLACE BID</a>
+                </div>
+              </div>
+            </article>
+
+            <article class="nft-card">
+              <a class="nft-card-media" href="product-detail-v2.html">
+                <img class="nft-card-img" src="assets/images/nft-card-abstract-1.jpg" width="255" height="255" alt="Sun-Glass">
+                <span class="nft-card-timer">07h 09m 12s</span>
+              </a>
+              <div class="nft-card-body">
+                <h3 class="nft-card-title"><a href="product-detail-v2.html">Sun-Glass</a></h3>
+                <div class="nft-card-footer">
+                  <div class="nft-card-bid">
+                    <span class="nft-card-bid-label">Current bid</span>
+                    <span class="nft-card-price">
+                      <img class="nft-card-eth" src="assets/images/icon-eth.svg" width="21" height="21" alt="ETH">
+                      1.75
+                    </span>
+                  </div>
+                  <a class="nft-card-btn" href="product-detail-bid.html">PLACE BID</a>
+                </div>
+              </div>
+            </article>
+
+            <article class="nft-card">
+              <a class="nft-card-media" href="product-detail-v2.html">
+                <img class="nft-card-img" src="assets/images/nft-sun-glass-2.jpg" width="255" height="255" alt="NuEvey">
+                <span class="nft-card-timer">19H 09m 12s</span>
+              </a>
+              <div class="nft-card-body">
+                <h3 class="nft-card-title"><a href="product-detail-v2.html">NuEvey</a></h3>
+                <div class="nft-card-footer">
+                  <div class="nft-card-bid">
+                    <span class="nft-card-bid-label">Current bid</span>
+                    <span class="nft-card-price">
+                      <img class="nft-card-eth" src="assets/images/icon-eth.svg" width="21" height="21" alt="ETH">
+                      1.25
+                    </span>
+                  </div>
+                  <a class="nft-card-btn" href="product-detail-bid.html">PLACE BID</a>
+                </div>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- Подвал сайта: логотип, навигация, копирайт и соцсети -->
+    <footer class="footer">
+      <div class="container">
+        <div class="footer-grid">
+          <a class="footer-logo" href="index.html">
+            <img src="assets/images/logo-light.svg" width="65" height="65" alt="DiveSea">
+            <span class="footer-logo-text">DiveSea</span>
+          </a>
+
+          <ul class="footer-nav">
+            <li><a class="footer-link" href="discover.html">Privacy Policy</a></li>
+            <li><a class="footer-link" href="discover.html">Term &amp; Conditions</a></li>
+            <li><a class="footer-link" href="creators.html">About Us</a></li>
+            <li><a class="footer-link" href="choose-wallet.html">Contact</a></li>
+          </ul>
+
+          <hr class="footer-divider">
+
+          <p class="footer-copy">&copy; 2023 DiveSea All Rights Reserved.</p>
+
+          <ul class="footer-socials">
+            <li>
+              <a class="footer-social-link" href="#instagram" aria-label="Instagram">
+                <img src="assets/images/icon-instagram-muted.svg" width="21" height="21" alt="">
+              </a>
+            </li>
+            <li>
+              <a class="footer-social-link" href="#linkedin" aria-label="LinkedIn">
+                <img src="assets/images/icon-linkedin-muted.svg" width="21" height="20" alt="">
+              </a>
+            </li>
+            <li>
+              <a class="footer-social-link" href="#facebook" aria-label="Facebook">
+                <img src="assets/images/icon-facebook-muted.svg" width="10" height="21" alt="">
+              </a>
+            </li>
+            <li>
+              <a class="footer-social-link" href="#twitter" aria-label="Twitter">
+                <img src="assets/images/icon-twitter-light.svg" width="21" height="17" alt="">
+              </a>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </footer>
+  </div>
+</body>
+</html>

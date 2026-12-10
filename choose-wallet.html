@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>DiveSea — Choose Wallet</title>
+  <link rel="icon" href="assets/images/logo-dark.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+  <!-- Модификатор page--wallet скрывает общие header/footer на десктопе/планшете и показывает их на мобильном -->
+  <div class="page page--wallet">
+    <!-- Общая шапка сайта (отображается на мобильной версии <= 767px) -->
+    <header class="header">
+      <div class="container">
+        <div class="header-inner">
+          <a class="header-logo" href="index.html">
+            <img src="assets/images/logo-dark.svg" width="53" height="53" alt="DiveSea">
+            <span class="header-logo-text">DiveSea</span>
+          </a>
+
+          <!-- Чисто CSS-переключатель мобильного меню -->
+          <input class="menu-toggle" type="checkbox" id="menu-toggle">
+          <label class="burger-btn" for="menu-toggle" aria-label="Toggle navigation menu">
+            <img src="assets/images/icon-burger.svg" width="32" height="22" alt="">
+          </label>
+
+          <div class="header-menu">
+            <nav class="nav" aria-label="Main navigation">
+              <ul class="nav-list">
+                <li><a class="nav-link" href="discover.html">Discover</a></li>
+                <li><a class="nav-link" href="creators.html">Creators</a></li>
+                <li><a class="nav-link" href="sell.html">Sell</a></li>
+                <li><a class="nav-link" href="stats.html">Stats</a></li>
+              </ul>
+            </nav>
+
+            <form class="search-box" action="discover.html" method="get">
+              <img class="search-icon" src="assets/images/icon-search.svg" width="22" height="22" alt="">
+              <input class="search-input" type="search" name="q" placeholder="Search Art Work / Creator" aria-label="Search Art Work or Creator">
+            </form>
+
+            <a class="btn-wallet" href="choose-wallet.html">Connect Wallet</a>
+          </div>
+        </div>
+      </div>
+    </header>
+
+    <!-- Двухколоночный экран подключения кошелька -->
+    <main class="main wallet-layout">
+      <!-- Левая светлая панель с выбором кошелька -->
+      <section class="wallet-left" aria-label="Choose wallet">
+        <div class="wallet-top">
+          <a class="wallet-logo" href="index.html">
+            <img src="assets/images/logo-dark.svg" width="53" height="53" alt="DiveSea">
+          </a>
+        </div>
+
+        <div class="wallet-box">
+          <h1 class="wallet-title">Choose Wallet</h1>
+
+          <!-- Чисто CSS-выбор кошелька на радиокнопках -->
+          <div class="wallet-options">
+            <label class="wallet-option">
+              <input class="wallet-option-radio" type="radio" name="wallet" value="metamask">
+              <span class="wallet-option-card">
+                <img class="wallet-option-icon" src="assets/images/wallet-metamask.png" width="39" height="39" alt="">
+                <span class="wallet-option-name">Metamask</span>
+                <img class="wallet-option-arrow" src="assets/images/icon-chevron-down.svg" width="16" height="16" alt="">
+              </span>
+            </label>
+
+            <label class="wallet-option">
+              <input class="wallet-option-radio" type="radio" name="wallet" value="trust">
+              <span class="wallet-option-card">
+                <img class="wallet-option-icon" src="assets/images/wallet-trust.png" width="39" height="39" alt="">
+                <span class="wallet-option-name">Trust Wallet</span>
+                <img class="wallet-option-arrow" src="assets/images/icon-chevron-down.svg" width="16" height="16" alt="">
+              </span>
+            </label>
+
+            <label class="wallet-option">
+              <input class="wallet-option-radio" type="radio" name="wallet" value="ethereum">
+              <span class="wallet-option-card">
+                <img class="wallet-option-icon" src="assets/images/icon-link-wallet.svg" width="39" height="39" alt="">
+                <span class="wallet-option-name">Enter ethereum address</span>
+                <img class="wallet-option-arrow" src="assets/images/icon-chevron-down.svg" width="16" height="16" alt="">
+              </span>
+            </label>
+          </div>
+
+          <a class="wallet-next-btn" href="profile-collection.html">Next</a>
+        </div>
+
+        <!-- Нижняя строка на десктопе/планшете -->
+        <div class="wallet-bottom">
+          <a class="wallet-bottom-link" href="discover.html">Privacy Policy</a>
+          <span class="wallet-bottom-copy">Copyright 2022</span>
+        </div>
+      </section>
+
+      <!-- Правая тёмная промо-панель (скрывается на мобильном <= 767px) -->
+      <aside class="wallet-right" aria-label="Start Your Own NFT Gallery">
+        <div class="wallet-art-wrap">
+          <img class="wallet-art-glow" src="assets/images/nft-hero-main.jpg" width="391" height="395" alt="" aria-hidden="true">
+          <img class="wallet-art-img" src="assets/images/nft-hero-main.jpg" width="391" height="395" alt="NFT Gallery Artwork">
+        </div>
+
+        <h2 class="wallet-promo-title">Start Your Own NFT Gallery</h2>
+        <p class="wallet-promo-text">CloseSea Is A Great Platform For Discover Largest NFTs And Other Stuff !!</p>
+
+        <!-- Навигатор слайдера из общего контракта -->
+        <div class="slider-nav wallet-slider-nav">
+          <button class="slider-nav-btn" type="button" aria-label="Previous">
+            <img src="assets/images/icon-arrow-left.svg" width="24" height="24" alt="">
+          </button>
+          <span class="slider-nav-divider" aria-hidden="true"></span>
+          <button class="slider-nav-btn" type="button" aria-label="Next">
+            <img src="assets/images/icon-arrow-right.svg" width="24" height="24" alt="">
+          </button>
+        </div>
+      </aside>
+    </main>
+
+    <!-- Общий подвал сайта (отображается на мобильной версии <= 767px) -->
+    <footer class="footer">
+      <div class="container">
+        <div class="footer-grid">
+          <a class="footer-logo" href="index.html">
+            <img src="assets/images/logo-light.svg" width="65" height="65" alt="DiveSea">
+            <span class="footer-logo-text">DiveSea</span>
+          </a>
+
+          <ul class="footer-nav">
+            <li><a class="footer-link" href="discover.html">Privacy Policy</a></li>
+            <li><a class="footer-link" href="discover.html">Term &amp; Conditions</a></li>
+            <li><a class="footer-link" href="creators.html">About Us</a></li>
+            <li><a class="footer-link" href="choose-wallet.html">Contact</a></li>
+          </ul>
+
+          <hr class="footer-divider">
+
+          <p class="footer-copy">&copy; 2023 DiveSea All Rights Reserved.</p>
+
+          <ul class="footer-socials">
+            <li>
+              <a class="footer-social-link" href="#instagram" aria-label="Instagram">
+                <img src="assets/images/icon-instagram-muted.svg" width="21" height="21" alt="">
+              </a>
+            </li>
+            <li>
+              <a class="footer-social-link" href="#linkedin" aria-label="LinkedIn">
+                <img src="assets/images/icon-linkedin-muted.svg" width="21" height="20" alt="">
+              </a>
+            </li>
+            <li>
+              <a class="footer-social-link" href="#facebook" aria-label="Facebook">
+                <img src="assets/images/icon-facebook-muted.svg" width="10" height="21" alt="">
+              </a>
+            </li>
+            <li>
+              <a class="footer-social-link" href="#twitter" aria-label="Twitter">
+                <img src="assets/images/icon-twitter-light.svg" width="21" height="17" alt="">
+              </a>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </footer>
+  </div>
+</body>
+</html>

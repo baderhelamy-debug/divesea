@@ -1,0 +1,315 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>DiveSea — Profile Activity</title>
+  <link rel="icon" href="assets/images/logo-dark.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+  <div class="page">
+    <!-- Шапка сайта: логотип, навигация, поиск, кнопка Connect Wallet и мобильный бургер -->
+    <header class="header">
+      <div class="container">
+        <div class="header-inner">
+          <a class="header-logo" href="index.html">
+            <img src="assets/images/logo-dark.svg" width="53" height="53" alt="DiveSea">
+            <span class="header-logo-text">DiveSea</span>
+          </a>
+
+          <!-- Чисто CSS-переключатель мобильного меню -->
+          <input class="menu-toggle" type="checkbox" id="menu-toggle">
+          <label class="burger-btn" for="menu-toggle" aria-label="Toggle navigation menu">
+            <img src="assets/images/icon-burger.svg" width="32" height="22" alt="">
+          </label>
+
+          <div class="header-menu">
+            <nav class="nav" aria-label="Main navigation">
+              <ul class="nav-list">
+                <li><a class="nav-link" href="discover.html">Discover</a></li>
+                <li><a class="nav-link" href="creators.html">Creators</a></li>
+                <li><a class="nav-link" href="sell.html">Sell</a></li>
+                <li><a class="nav-link" href="stats.html">Stats</a></li>
+              </ul>
+            </nav>
+
+            <form class="search-box" action="discover.html" method="get">
+              <img class="search-icon" src="assets/images/icon-search.svg" width="22" height="22" alt="">
+              <input class="search-input" type="search" name="q" placeholder="Search Art Work / Creator" aria-label="Search Art Work or Creator">
+            </form>
+
+            <a class="btn-wallet" href="choose-wallet.html">Connect Wallet</a>
+          </div>
+        </div>
+      </div>
+    </header>
+
+    <!-- Основной контент: профиль автора и вкладка Activity -->
+    <main class="main profile-page">
+      <div class="container">
+        <!-- Широкая обложка профиля -->
+        <div class="profile-cover">
+          <img class="profile-cover-img" src="assets/images/profile-cover.jpg" width="1247" height="355" alt="Harry K. profile cover">
+        </div>
+
+        <!-- Двухколоночная сетка: слева данные автора, справа вкладки и лента активности -->
+        <div class="profile-layout">
+          <!-- Левая колонка профиля -->
+          <aside class="profile-sidebar">
+            <!-- Круглый аватар с перекрытием обложки и бейджем верификации (CSS Grid без position) -->
+            <div class="profile-avatar-wrap">
+              <div class="profile-avatar-box">
+                <img class="profile-avatar-img" src="assets/images/profile-avatar.jpg" width="165" height="165" alt="Harry K.">
+                <img class="profile-avatar-verified" src="assets/images/icon-activity-sale.svg" width="29" height="29" alt="Verified creator">
+              </div>
+            </div>
+
+            <!-- Имя, ник и кнопка подписки -->
+            <div class="profile-intro">
+              <div class="profile-name-group">
+                <h1 class="profile-name">Harry K.</h1>
+                <p class="profile-handle">@Harryknft</p>
+              </div>
+              <a class="profile-follow-btn" href="choose-wallet.html">Follow +</a>
+            </div>
+
+            <!-- Ключевые показатели профиля -->
+            <div class="profile-stats">
+              <div class="profile-stat">
+                <span class="profile-stat-value">86 ETH</span>
+                <span class="profile-stat-label">Total Sales</span>
+              </div>
+              <div class="profile-stat">
+                <span class="profile-stat-value">12K</span>
+                <span class="profile-stat-label">Followers</span>
+              </div>
+              <div class="profile-stat">
+                <span class="profile-stat-value">587</span>
+                <span class="profile-stat-label">Followings</span>
+              </div>
+            </div>
+
+            <!-- Описание автора (Bio) -->
+            <div class="profile-bio">
+              <h2 class="profile-bio-title">Bio</h2>
+              <p class="profile-bio-text">the artist who transforms the intangible into priceless assets with their incredible NFT creations. From stunning visuals to mind-bending concepts,</p>
+            </div>
+
+            <!-- Социальные сети автора -->
+            <ul class="profile-socials">
+              <li>
+                <a class="profile-social-link" href="#instagram" aria-label="Instagram">
+                  <img src="assets/images/icon-instagram-dark.svg" width="16" height="16" alt="">
+                </a>
+              </li>
+              <li>
+                <a class="profile-social-link" href="#linkedin" aria-label="LinkedIn">
+                  <img src="assets/images/icon-linkedin-dark.svg" width="16" height="15" alt="">
+                </a>
+              </li>
+              <li>
+                <a class="profile-social-link" href="#facebook" aria-label="Facebook">
+                  <img src="assets/images/icon-facebook-dark.svg" width="8" height="16" alt="">
+                </a>
+              </li>
+              <li>
+                <a class="profile-social-link" href="#twitter" aria-label="Twitter">
+                  <img src="assets/images/icon-twitter-dark.svg" width="16" height="13" alt="">
+                </a>
+              </li>
+            </ul>
+          </aside>
+
+          <!-- Правая колонка: вкладки, фильтры и список транзакций -->
+          <section class="profile-content" aria-label="Creator activity">
+            <nav class="profile-tabs" aria-label="Profile sections">
+              <a class="profile-tab" href="profile-collection.html">
+                <img class="profile-tab-icon" src="assets/images/icon-tab-collection.svg" width="23" height="22" alt="">
+                <span>Collection</span>
+              </a>
+              <a class="profile-tab profile-tab--active" href="profile-activity.html" aria-current="page">
+                <img class="profile-tab-icon" src="assets/images/icon-tab-activity.svg" width="22" height="22" alt="">
+                <span>Activity</span>
+              </a>
+            </nav>
+
+            <!-- Кнопки фильтров активности (Sales, All Chains) -->
+            <div class="activity-filters">
+              <button class="activity-filter-btn" type="button">
+                <img class="activity-filter-icon" src="assets/images/icon-cart.svg" width="21" height="21" alt="">
+                <span>Sales</span>
+                <img class="activity-filter-arrow" src="assets/images/icon-chevron-down.svg" width="14" height="14" alt="">
+              </button>
+
+              <button class="activity-filter-btn" type="button">
+                <img class="activity-filter-icon" src="assets/images/icon-vector-3.svg" width="22" height="22" alt="">
+                <span>All Chains</span>
+                <img class="activity-filter-arrow" src="assets/images/icon-chevron-down.svg" width="14" height="14" alt="">
+              </button>
+            </div>
+
+            <!-- Карточки событий активности -->
+            <div class="activity-list">
+              <article class="activity-card">
+                <div class="activity-card-top">
+                  <a class="activity-card-item" href="product-detail.html">
+                    <img class="activity-thumb" src="assets/images/avatar-julia-sa.jpg" width="64" height="68" alt="NeuVey">
+                    <div class="activity-info">
+                      <h3 class="activity-title">NeuVey</h3>
+                      <span class="activity-author">
+                        <span>JenifferS</span>
+                        <img class="activity-verified" src="assets/images/icon-activity-sale.svg" width="12" height="13" alt="Verified">
+                      </span>
+                    </div>
+                  </a>
+
+                  <div class="activity-card-right">
+                    <div class="activity-meta">
+                      <span class="activity-status">Sale</span>
+                      <span class="activity-price">
+                        <img class="activity-eth" src="assets/images/icon-eth.svg" width="14" height="17" alt="ETH">
+                        16,4
+                      </span>
+                      <span class="activity-time">6 Minutes ago</span>
+                    </div>
+                    <img class="activity-chevron" src="assets/images/icon-chevron-down.svg" width="14" height="14" alt="">
+                  </div>
+                </div>
+
+                <div class="activity-metrics">
+                  <div class="activity-metric">
+                    <span class="activity-metric-label">USD Price</span>
+                    <span class="activity-metric-value">$19K</span>
+                  </div>
+                  <div class="activity-metric">
+                    <span class="activity-metric-label">Quantity</span>
+                    <span class="activity-metric-value">14.9K</span>
+                  </div>
+                  <div class="activity-metric">
+                    <span class="activity-metric-label">floor price</span>
+                    <span class="activity-metric-value">
+                      <img class="activity-metric-eth" src="assets/images/icon-eth.svg" width="12" height="16" alt="ETH">
+                      16,4
+                    </span>
+                  </div>
+                  <div class="activity-metric">
+                    <span class="activity-metric-label">traded</span>
+                    <span class="activity-metric-value">
+                      <img class="activity-metric-eth" src="assets/images/icon-eth.svg" width="12" height="16" alt="ETH">
+                      26,4
+                    </span>
+                  </div>
+                </div>
+              </article>
+
+              <article class="activity-card">
+                <div class="activity-card-top">
+                  <a class="activity-card-item" href="product-detail.html">
+                    <img class="activity-thumb" src="assets/images/nft-card-abstract-3.jpg" width="64" height="68" alt="NeuVey">
+                    <div class="activity-info">
+                      <h3 class="activity-title">NeuVey</h3>
+                      <span class="activity-author">
+                        <span>JenifferS</span>
+                        <img class="activity-verified" src="assets/images/icon-activity-sale.svg" width="12" height="13" alt="Verified">
+                      </span>
+                    </div>
+                  </a>
+
+                  <div class="activity-card-right">
+                    <div class="activity-meta">
+                      <span class="activity-status">Sale</span>
+                      <span class="activity-price">
+                        <img class="activity-eth" src="assets/images/icon-eth.svg" width="14" height="17" alt="ETH">
+                        16,4
+                      </span>
+                      <span class="activity-time">6 Minutes ago</span>
+                    </div>
+                    <img class="activity-chevron" src="assets/images/icon-chevron-down.svg" width="14" height="14" alt="">
+                  </div>
+                </div>
+
+                <div class="activity-metrics">
+                  <div class="activity-metric">
+                    <span class="activity-metric-label">USD Price</span>
+                    <span class="activity-metric-value">$19K</span>
+                  </div>
+                  <div class="activity-metric">
+                    <span class="activity-metric-label">Quantity</span>
+                    <span class="activity-metric-value">14.9K</span>
+                  </div>
+                  <div class="activity-metric">
+                    <span class="activity-metric-label">floor price</span>
+                    <span class="activity-metric-value">
+                      <img class="activity-metric-eth" src="assets/images/icon-eth.svg" width="12" height="16" alt="ETH">
+                      16,4
+                    </span>
+                  </div>
+                  <div class="activity-metric">
+                    <span class="activity-metric-label">traded</span>
+                    <span class="activity-metric-value">
+                      <img class="activity-metric-eth" src="assets/images/icon-eth.svg" width="12" height="16" alt="ETH">
+                      26,4
+                    </span>
+                  </div>
+                </div>
+              </article>
+            </div>
+
+            <!-- Индикатор подгрузки активности -->
+            <div class="loader-wrap profile-loader-wrap profile-loader-wrap--activity">
+              <div class="loader loader--sm" role="status" aria-label="Loading more activity"></div>
+            </div>
+          </section>
+        </div>
+      </div>
+    </main>
+
+    <!-- Подвал сайта: логотип, навигация, копирайт и соцсети -->
+    <footer class="footer">
+      <div class="container">
+        <div class="footer-grid">
+          <a class="footer-logo" href="index.html">
+            <img src="assets/images/logo-light.svg" width="65" height="65" alt="DiveSea">
+            <span class="footer-logo-text">DiveSea</span>
+          </a>
+
+          <ul class="footer-nav">
+            <li><a class="footer-link" href="discover.html">Privacy Policy</a></li>
+            <li><a class="footer-link" href="discover.html">Term &amp; Conditions</a></li>
+            <li><a class="footer-link" href="creators.html">About Us</a></li>
+            <li><a class="footer-link" href="choose-wallet.html">Contact</a></li>
+          </ul>
+
+          <hr class="footer-divider">
+
+          <p class="footer-copy">&copy; 2023 DiveSea All Rights Reserved.</p>
+
+          <ul class="footer-socials">
+            <li>
+              <a class="footer-social-link" href="#instagram" aria-label="Instagram">
+                <img src="assets/images/icon-instagram-muted.svg" width="21" height="21" alt="">
+              </a>
+            </li>
+            <li>
+              <a class="footer-social-link" href="#linkedin" aria-label="LinkedIn">
+                <img src="assets/images/icon-linkedin-muted.svg" width="21" height="20" alt="">
+              </a>
+            </li>
+            <li>
+              <a class="footer-social-link" href="#facebook" aria-label="Facebook">
+                <img src="assets/images/icon-facebook-muted.svg" width="10" height="21" alt="">
+              </a>
+            </li>
+            <li>
+              <a class="footer-social-link" href="#twitter" aria-label="Twitter">
+                <img src="assets/images/icon-twitter-light.svg" width="21" height="17" alt="">
+              </a>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </footer>
+  </div>
+</body>
+</html>
